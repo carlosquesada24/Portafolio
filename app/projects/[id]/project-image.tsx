@@ -1,0 +1,59 @@
+"use client";
+
+import Image from "next/image";
+import { useState } from "react";
+
+type ProjectImageProps = {
+  alt: string;
+  src: string;
+};
+
+export default function ProjectImage({ alt, src }: ProjectImageProps) {
+  const [hasError, setHasError] = useState(false);
+
+  return (
+    <figure className="my-3 w-full overflow-hidden rounded-2xl border border-[#d9d5c8] bg-[#e8e5da]">
+      <div className="relative aspect-[4/3] w-full">
+        {hasError ? (
+          <div
+            aria-label={alt}
+            className="relative flex h-full flex-col justify-between overflow-hidden p-6 sm:p-10"
+            role="img"
+          >
+            <span
+              aria-hidden="true"
+              className="absolute -right-12 -top-16 size-56 rounded-full border border-[#b6b1a3] sm:size-72"
+            />
+            <span
+              aria-hidden="true"
+              className="absolute -right-3 -top-7 size-36 rounded-full border border-[#b6b1a3] sm:size-48"
+            />
+            <span
+              aria-hidden="true"
+              className="absolute bottom-0 left-[18%] h-1/2 w-px bg-[#c5c0b2]"
+            />
+            <span
+              aria-hidden="true"
+              className="absolute bottom-[22%] left-0 h-px w-[60%] bg-[#c5c0b2]"
+            />
+            <span className="relative text-xs font-semibold uppercase tracking-[0.18em] text-[#666257]">
+              Archivo visual
+            </span>
+            <span className="relative max-w-xs text-2xl font-semibold leading-tight text-[#383831] sm:text-4xl">
+              Imagen no disponible
+            </span>
+          </div>
+        ) : (
+          <Image
+            alt={alt}
+            className="object-contain"
+            fill
+            onError={() => setHasError(true)}
+            sizes="(max-width: 768px) 100vw, 900px"
+            src={src}
+          />
+        )}
+      </div>
+    </figure>
+  );
+}

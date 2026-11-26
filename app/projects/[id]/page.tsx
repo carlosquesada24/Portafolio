@@ -1,156 +1,214 @@
-"use client";
+import { Suspense } from "react";
+import Link from "next/link";
+import { notFound } from "next/navigation";
 import portfolioProjects from "@/data";
-import { useParams } from "next/navigation";
-import React from "react";
+import ProjectImage from "./project-image";
 
-const ProjectDetailPage = () => {
-  const params = useParams();
-
-  console.log(params);
-
-  const project = portfolioProjects.find((p) => p.id === parseInt(params.id));
-
-  return (
-    <div className="">
-      {/* <h1 className="text-2xl font-bold">Plataforma delivery</h1>
-      <p>Compra de máquinas asiáticas de estética</p> */}
-
-      {project?.slides.map((section, index) => (
-        <div key={index} className="flex flex-col gap-4 my-24">
-          <h2 className="text-3xl font-bold">{section.title}</h2>
-          <h3 className="text-xl font-semibold">{section.subtitle}</h3>
-          {section.blocks.map((block, blockIndex) => (
-            <div key={blockIndex} className="flex flex-col gap-2">
-              {block.heading && (
-                <h4 className="text-md font-semibold">{block.heading}</h4>
-              )}
-              {block.text && <p>{block.text}</p>}
-              {block.items && (
-                <ul className="list-disc pl-5">
-                  {block.items.map((item, itemIndex) => (
-                    <li key={itemIndex}>{item}</li>
-                  ))}
-                </ul>
-              )}
-              {block.image && (
-                <img
-                  src={block.image}
-                  alt={block.heading}
-                  className="max-w-full h-auto"
-                />
-              )}
-            </div>
-          ))}
-        </div>
-      ))}
-
-      {/* 
-      <div className="flex flex-col gap-4 my-12">
-        <h2 className="text-xl font-bold">Información general</h2>
-        <p>Compras internacionales en un solo lugar</p>
-        <p>
-          Del chat al control de importaciones de máquinas estéticas asiáticas.
-        </p>
-        <p>Compras, pedidos y clientes desde el celular.</p>
-        <p>Software web</p>
-      </div>
-
-      <div className="flex flex-col gap-4 mb-12">
-        <h2 className="text-xl font-bold">Problemas</h2>
-        <h3 className="text-lg font-semibold">
-          Una comunidad que quiere saber qué pasa con su dinero
-        </h3>
-        <p>Junta directiva de la ADI</p>
-        <ol>
-          <li>
-            Aumentar la confianza frente al pueblo al comunicar la información
-            sobre las finanzas y los proyectos de forma clara y transparente
-          </li>
-          <li>
-            Ordenar la información de las mismas áreas al simplificar y
-            sistematizar para que no sea doloroso la gestión y poder tomar
-            mejores decisiones
-          </li>
-        </ol>
-        <p>Los vecinos de Baidambú</p>
-        <ol>
-          <li>
-            Facilitar la toma del bus para evitar llegar tarde o alistarse en
-            carreras al tener claridad consultando desde el celular por dónde va
-            el bus y cuándo llega.
-          </li>
-          <li>Tener claridad en qué se destina el dinero de la comunidad.</li>
-        </ol>
-      </div>
-
-      <div className="flex flex-col gap-4 mb-12">
-        <h2 className="text-xl font-bold">Estudio de mercado</h2>
-        <h3>Las apps del mercado no resuelven los problemas fácilmente</h3>
-
-        <p className="font-semibold">Fortalezas</p>
-
-        <p>Ya tiene ciertas funcionalidades hechas</p>
-        <p>
-          Está enfocados para ver cierta información lo más absurdamente posible
-        </p>
-
-        <p className="font-semibold">Debilidades</p>
-
-        <p>Deja muchos datos importantes por fuera.</p>
-        <p>
-          La interfaz de usuario es accesible desde la computadora, no desde el
-          celular
-        </p>
-
-        <p className="font-semibold">Puntos de mejora</p>
-        <p>
-          Detallar más la información de las transacciones, que no sea un simple
-          título, monto y tipo de transacción. Sino que se puedan asociar los
-          proyectos o que tal vez se pueda ver incluso quién fue el que cargó la
-          transacción, dónde fue, etcétera
-        </p>
-        <p>
-          Será una interfaz visual accesible para ingresar desde el celular y no
-          tener que verlo solo desde la computadora y poder consultar la
-          información fácilmente desde una reunión presencialmente, además de
-          más bonita
-        </p>
-      </div>
-
-      <div className="flex flex-col gap-4 mb-12">
-        <h2 className="text-xl font-bold">
-          ¿Qué incluye la primera versión del software como solución?
-        </h2>
-        <h3>Empezamos con lo esencial</h3>
-        <p className="font-bold">¿Qué incluye?</p>
-        <p className="font-semibold">Finanzas simples</p>
-        <p>
-          Registro de ingresos y egresos, con filtros por fecha, tipo y monto.
-        </p>
-        <p className="font-semibold">Detalle de cada movimiento</p>
-        <p>
-          Más allá de lo básico para poder ver la evolución y tener más control
-          de quién hizo qué
-        </p>
-        <p className="font-semibold">Ubicación del bus por GPS</p>
-        <p>Tanto ubicación en tiempo real y un mapa para poder visualizar</p>
-        <p className="font-semibold">Diseño adaptable</p>
-        <p>Funciona en teléfono y en computadora.</p>
-        <p className="font-bold">¿Qué no incluye?</p>
-        <p className="font-semibold">Extracción de montos automática</p>
-        <p>Con base en la carga de facturas</p>
-        <p className="font-semibold">Gestión de proyectos</p>
-        <p>Con sus tareas relacionadas y porcentaje de progreso</p>
-      </div>
-
-      <div className="flex flex-col gap-4 mb-12">
-        <h2 className="text-xl font-bold">
-          ¿Cómo la junta registra un movimiento financiero?
-        </h2>
-        <h3>Son 4 pasos y se realizan en menos de un minuto</h3>
-      </div> */}
-    </div>
-  );
+type ProjectDetailPageProps = {
+  params: Promise<{ id: string }>;
 };
 
-export default ProjectDetailPage;
+export function generateStaticParams() {
+  return portfolioProjects.map((project) => ({ id: String(project.id) }));
+}
+
+export default function ProjectDetailPage({
+  params,
+}: ProjectDetailPageProps) {
+  return (
+    <Suspense
+      fallback={
+        <main className="min-h-screen bg-[#f1efe5] px-6 py-12 text-[#30302c] sm:px-10">
+          <p className="mx-auto w-full max-w-6xl" role="status">
+            Cargando caso de estudio…
+          </p>
+        </main>
+      }
+    >
+      <ProjectDetailContent params={params} />
+    </Suspense>
+  );
+}
+
+async function ProjectDetailContent({ params }: ProjectDetailPageProps) {
+  const { id } = await params;
+  const project = portfolioProjects.find((item) => String(item.id) === id);
+
+  if (!project) {
+    notFound();
+  }
+
+  const projectIndex = portfolioProjects.findIndex(
+    (item) => item.id === project.id,
+  );
+  const previousProject = portfolioProjects[projectIndex - 1];
+  const nextProject = portfolioProjects[projectIndex + 1];
+
+  return (
+    <main className="min-h-screen overflow-hidden bg-[#f1efe5] text-[#30302c]">
+      <div className="mx-auto w-full max-w-7xl px-6 pb-24 sm:px-10 lg:px-16">
+        <Link
+          className="inline-flex py-5 text-sm font-semibold underline decoration-[#858174] underline-offset-4 transition-colors hover:text-[#777365] focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#777365] motion-reduce:transition-none sm:py-7"
+          href="/"
+        >
+          Volver al portafolio
+        </Link>
+
+        <article className="project-detail-enter min-w-0">
+          <header className="flex flex-col gap-7 pb-20 pt-12 sm:gap-9 sm:pb-28 sm:pt-20 lg:pb-36">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#6d6a60] sm:text-sm">
+              {project.category}
+            </p>
+            <h1 className="max-w-6xl break-words text-[clamp(3.5rem,11vw,8.5rem)] font-bold leading-[0.94] tracking-[-0.065em]">
+              {project.title}
+            </h1>
+            <p className="max-w-3xl text-xl leading-snug tracking-[-0.025em] sm:text-2xl lg:text-3xl">
+              {project.description}
+            </p>
+          </header>
+
+          <section
+            aria-labelledby="project-overview"
+            className="border-y border-[#c9c5b8] py-8 sm:py-10"
+          >
+            <h2
+              className="mb-7 text-2xl font-semibold tracking-tight sm:mb-9 sm:text-3xl"
+              id="project-overview"
+            >
+              Información general
+            </h2>
+            <dl className="grid min-w-0 grid-cols-1 gap-7 sm:grid-cols-2 lg:grid-cols-3">
+              {project.client && (
+                <div className="min-w-0">
+                  <dt className="mb-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#777365]">
+                    Cliente
+                  </dt>
+                  <dd className="break-words text-lg sm:text-xl">
+                    {project.client}
+                  </dd>
+                </div>
+              )}
+              <div className="min-w-0">
+                <dt className="mb-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#777365]">
+                  Categoría
+                </dt>
+                <dd className="break-words text-lg sm:text-xl">
+                  {project.category}
+                </dd>
+              </div>
+              <div className="min-w-0">
+                <dt className="mb-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#777365]">
+                  Tipo de proyecto
+                </dt>
+                <dd className="break-words text-lg sm:text-xl">
+                  {project.projectType}
+                </dd>
+              </div>
+            </dl>
+          </section>
+
+          {project.slides.length > 0 ? (
+            <div className="flex flex-col gap-24 pt-20 sm:gap-32 sm:pt-28">
+              {project.slides.map((section, index) => (
+                <section
+                  aria-labelledby={`project-section-${index}`}
+                  className="grid min-w-0 gap-8 lg:grid-cols-[minmax(14rem,0.7fr)_minmax(0,1.3fr)] lg:gap-16"
+                  key={`${section.title}-${index}`}
+                >
+                  <div className="min-w-0">
+                    {section.subtitle && (
+                      <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#777365] sm:text-sm">
+                        {section.subtitle}
+                      </p>
+                    )}
+                    <h2
+                      className="break-words text-3xl font-semibold leading-tight tracking-[-0.04em] sm:text-4xl lg:text-5xl"
+                      id={`project-section-${index}`}
+                    >
+                      {section.title}
+                    </h2>
+                  </div>
+
+                  <div className="grid min-w-0 gap-12 sm:gap-16">
+                    {section.blocks.map((block, blockIndex) => (
+                      <div
+                        className="flex min-w-0 flex-col gap-4"
+                        key={blockIndex}
+                      >
+                        {block.heading && (
+                          <h3 className="break-words text-xl font-semibold tracking-tight sm:text-2xl">
+                            {block.heading}
+                          </h3>
+                        )}
+                        {block.text && (
+                          <p className="max-w-3xl break-words text-base leading-relaxed sm:text-lg">
+                            {block.text}
+                          </p>
+                        )}
+                        {block.items && block.items.length > 0 && (
+                          <ul className="grid max-w-3xl gap-3 pl-5 text-base leading-relaxed marker:text-[#999485] sm:text-lg">
+                            {block.items.map((item) => (
+                              <li className="break-words pl-1" key={item}>
+                                {item}
+                              </li>
+                            ))}
+                          </ul>
+                        )}
+                        {block.image && (
+                          <ProjectImage
+                            alt={block.heading ?? section.title}
+                            src={block.image}
+                          />
+                        )}
+                      </div>
+                    ))}
+                  </div>
+                </section>
+              ))}
+            </div>
+          ) : (
+            <p className="max-w-3xl py-16 text-lg leading-relaxed text-[#55534c] sm:py-24 sm:text-xl">
+              La información disponible para este caso se presenta en el resumen
+              general.
+            </p>
+          )}
+        </article>
+
+        <nav
+          aria-label="Navegación entre casos de estudio"
+          className="mt-20 flex min-h-24 items-center justify-between gap-6 border-t border-[#c9c5b8] pt-8 sm:mt-28"
+        >
+          {previousProject ? (
+            <Link
+              className="group flex max-w-[45%] flex-col gap-2 text-left transition-colors hover:text-[#777365] focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#777365] motion-reduce:transition-none"
+              href={`/projects/${previousProject.id}`}
+            >
+              <span className="text-xs font-semibold uppercase tracking-[0.16em] text-[#777365]">
+                ← Caso anterior
+              </span>
+              <span className="break-words text-base font-semibold sm:text-lg">
+                {previousProject.title}
+              </span>
+            </Link>
+          ) : (
+            <span aria-hidden="true" />
+          )}
+
+          {nextProject && (
+            <Link
+              className="group ml-auto flex max-w-[45%] flex-col gap-2 text-right transition-colors hover:text-[#777365] focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#777365] motion-reduce:transition-none"
+              href={`/projects/${nextProject.id}`}
+            >
+              <span className="text-xs font-semibold uppercase tracking-[0.16em] text-[#777365]">
+                Siguiente caso →
+              </span>
+              <span className="break-words text-base font-semibold sm:text-lg">
+                {nextProject.title}
+              </span>
+            </Link>
+          )}
+        </nav>
+      </div>
+    </main>
+  );
+}

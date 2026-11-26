@@ -1,6 +1,6 @@
 # SPEC 01 — Diseño de páginas de casos de estudio
 
-> **Estado:** Borrador
+> **Estado:** Aprobado
 > **Depende de:** Ninguna
 > **Fecha:** 2026-11-26
 > **Objetivo:** Rediseñar la página de detalle para presentar cuatro casos de estudio con una narrativa visual coherente, basada en `data.ts` y en la documentación disponible.
