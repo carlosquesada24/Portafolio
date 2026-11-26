@@ -1,36 +1,11 @@
+import portfolioProjects from "@/data";
 import Image from "next/image";
+import Link from "next/link";
 
 export default function Home() {
 
-  const portfolioProjects = [
-  {
-    id: 1,
-    title: "Rediseño de compra de tiquetes en línea",
-    client: "Musoc",
-    description: "Selección de asientos clara y fácil (sobre todo desde el celular).",
-    category: "Software web",
-    projectType: "Propuesta conceptual (proyecto personal)",
-  },
-  {
-    id: 2,
-    title: "ADI Baidambú",
-    client: "ADI Baidambú",
-    description:
-      "App web para finanzas claras y ubicación del bus en tiempo real para los vecinos de Baidambú.",
-    category: "Software web",
-    projectType: "Propuesta conceptual (proyecto personal)",
-  },
-  {
-    id: 3,
-    title: "Compras internacionales en un solo lugar",
-    client: null,
-    description:
-      "Del chat al control de importaciones de máquinas estéticas asiáticas. Compras, pedidos y clientes desde el celular.",
-    category: "Software web",
-    projectType: "Propuesta conceptual (proyecto personal)",
-  },
-];
-  
+
+
   return (
     <div className="">
 
@@ -43,17 +18,47 @@ export default function Home() {
         </p>
       </section>
 
-      <section>
+      {/* <section>
         <h2 className="text-[48px] font-bold">Casos de estudio</h2>
         <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
           {portfolioProjects.map((project) => (
             <div key={project.id} className="border p-4 rounded-lg">
+              <Image
+                src={project.thumbnailURL}
+                alt={project.title}
+                width={400}
+                height={300}
+                // fill ue}
+                className="mb-4 rounded-lg object-fill"
+              />
               <h3 className="text-xl font-semibold">{project.title}</h3>
               <p className="text-gray-600">{project.client}</p>
               <p>{project.description}</p>
               <p className="text-sm text-gray-500">{project.category}</p>
               <p className="text-sm text-gray-500">{project.projectType}</p>
             </div>
+          ))}
+        </div>
+      </section> */}
+
+      <section>
+        <h2 className="text-[48px] font-bold">Casos de estudio</h2>
+        <div className="grid grid-cols-1 gap-12 md:grid-cols-2">
+          {portfolioProjects.map((project) => (
+            <Link key={project.id} href={`/projects/${project.id}`} className="">
+              <h3 className="text-3xl font-semibold mb-4">{project.title}</h3>
+              
+              <img
+                src={project.thumbnailURL}
+                alt={project.title}
+                // width={400}
+                // height={300}
+                // fill ue}
+                className="mb-4 rounded-lg object-fill"
+              />
+              
+              
+            </Link>
           ))}
         </div>
       </section>
