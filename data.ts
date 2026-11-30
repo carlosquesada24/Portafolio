@@ -373,7 +373,7 @@ const portfolioProjects: PortfolioProject[] = [
       "Una propuesta de portal para que cada cliente consulte el avance de su proceso de Job Hunting, sus oportunidades y las próximas tareas.",
     category: "Software web, portal de clientes",
     projectType: "Proyecto en progreso",
-    thumbnailURL: "/human-capital-and-advice/portal-clientes.png",
+    thumbnailURL: "/thumbnail-proyecto-4.png",
     slides: [
       {
         title: "Información clara para cada proceso",
