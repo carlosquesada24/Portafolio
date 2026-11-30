@@ -348,6 +348,35 @@ const portfolioProjects: PortfolioProject[] = [
         ],
       },
       {
+        title: "¿Cómo se crea una compra simple?",
+        blocks: [
+          {
+            heading: "Mockup 1",
+            image: "/chinese-purchases-platform/flujo-1/Crear compra - Paso 1.png",
+          },
+          {
+            heading: "Mockup 2",
+            image: "/chinese-purchases-platform/flujo-1/Crear compra - Paso 2.png",
+          },
+          {
+            heading: "Mockup 3",
+            image: "/chinese-purchases-platform/flujo-1/Crear compra - Paso 3.png",
+          },
+          {
+            heading: "Mockup 4",
+            image: "/chinese-purchases-platform/flujo-1/Crear compra - Paso 4.png",
+          },
+          {
+            heading: "Mockup 5",
+            image: "/chinese-purchases-platform/flujo-1/Crear compra - Paso 5.png",
+          },
+          {
+            heading: "Wireframe",
+            image: "/chinese-purchases-platform/flujo-1/Flujo de usuario 1 wireframe.png",
+          },
+        ],
+      },
+      {
         title: "Una hoja de ruta propuesta por versiones",
         subtitle: "Evolución planteada",
         blocks: [
