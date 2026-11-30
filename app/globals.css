@@ -54,9 +54,32 @@ body {
     font-weight: bold;
   } */
 
-  .section-title {
-    font-size: 1.5rem;
+  .section-page-title {
+    font-size: 48px;
     font-weight: bold;
-    margin-bottom: 1rem;
   }
+
+  /* Project Cards */
+  .project-card-title {
+    
+  }
+
+
+  /* Project Detail page */
+  .project-detail-page-title {
+   
+  }
+
+  .project-detail-page-subtitle {
+    
+  }
+
+  .project-detail-page-title-information-section {
+
+  }
+
+  .project-detail-page-paragraph-information-section {
+ 
+  }
+
 }

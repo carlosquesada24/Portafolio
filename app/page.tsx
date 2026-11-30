@@ -46,7 +46,7 @@ export default function Home() {
         <div className="grid grid-cols-1 gap-12 md:grid-cols-2">
           {portfolioProjects.map((project) => (
             <Link key={project.id} href={`/projects/${project.id}`} className="">
-              <h3 className="text-3xl font-semibold mb-4">{project.title}</h3>
+              <h3 className="text-[30px] font-semibold mb-4">{project.title}</h3>
               
               <img
                 src={project.thumbnailURL}
