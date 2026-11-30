@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f1efe5;
+  --foreground: #30302c;
 }
 
 @theme inline {
@@ -14,8 +14,8 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #30302c;
+    --foreground: #f1efe5;
   }
 }
 
@@ -44,5 +44,19 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .project-detail-enter {
     animation: none;
+  }
+}
+
+@layer base {
+  /* p {
+    color: rgb(145, 22, 22);
+    font-size: x-large;
+    font-weight: bold;
+  } */
+
+  .section-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
   }
 }
