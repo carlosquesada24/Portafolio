@@ -1,6 +1,6 @@
 # SPEC 03 — Imágenes del flujo de compra simple
 
-> **Estado:** Borrador
+> **Estado:** Aprobado
 > **Depende de:** SPEC 02
 > **Fecha:** 2026-11-30
 > **Objetivo:** Agregar al detalle del proyecto 3 una diapositiva “¿Cómo se crea una compra simple?” con los seis mockups y el wireframe del único flujo de compra disponible.
