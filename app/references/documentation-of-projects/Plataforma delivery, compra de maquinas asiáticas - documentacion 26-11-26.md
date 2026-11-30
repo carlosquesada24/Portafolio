@@ -75,7 +75,7 @@ Facilitar la búsqueda y la gestión de la información por cliente de la compra
 
 tanto de: compras, pedidos, clientes, proceso de compra, 
 
-ventas?, finanzas?, Order tracking?
+ventas?, finanzas?, Order  ?
 
 Tanto Pedro como los otros socios puedan usarlo
 
@@ -88,7 +88,7 @@ Análisis comparativo entre plataformas y apps similares o de la competencia par
 | Fortalezas |   • Lógica compleja ya hecha
   • Pasarela de pago implementada.  | Lógica compleja ya hecha
   • Intuitivas en las vistas más como de compra de los productos |  |
-| Debilidades |   • Muy poco intuitivas. Mucha información que satura la vista. sobre todo en las vistas de gestión de compras y order tracking
+| Debilidades |   • Muy poco intuitivas. Mucha información que satura la vista. sobre todo en las vistas de gestión de compras y order  
   • Más enfocada en utilizar para computadora, no para celular 
   • Es más que todo para uso de que uno mismo haga el pedido, no delegarlo a alguien más. 
   • Desde el punto de vista de Pedro no hay como un portal simple para mostrar la información al cliente.  |   • Intuitivas en las vistas de cara al cliente pero mucho menos en las vistas de gestión interna
@@ -107,7 +107,7 @@ Análisis comparativo entre plataformas y apps similares o de la competencia par
 
 - Hacer UX UI más intuitiva sobre todo en las vistas de:
     - gestión de compras
-    - order tracking
+    - order  
 - Hacerlas responsive para celular
 - Simplificar el análisis de las probabilidades de si es un producto real o es una estafa. Tal vez extrayendo las reseñas y comentarios negativos y positivos y haciendo un resumen o un cálculo para no tener que hacerlo manualmente
 - Simplificar el agregar productos para pedido.
@@ -416,7 +416,7 @@ Llevar los pagos a proveedores y los gastos de cada compra (courier, aduana).
 
 Si hay varios socios: definir si la utilidad se reparte, o al menos ver quién vendió cada cosa.
 
-6. Envío, aduana y tracking
+6. Envío, aduana y  
 
 Guardar el número de guía, la transportista y el link de rastreo por compra o por paquete. Una compra puede llegar en varios paquetes.
 
@@ -652,7 +652,7 @@ Gestión interna
     - Registrar **anticipos y abonos** del cliente con su comprobante (captura de SINPE, transferencia) y ver el saldo pendiente por pedido.
     - **Dashboard de finanzas**: ingresos, costos, utilidad por periodo, por socio y por cliente, y cuentas por cobrar. Ya tenías anotado que le falta un filtro.
 
-- Gestión de envío, aduana y tracking (esto creo que por compra)
+- Gestión de envío, aduana y   (esto creo que por compra)
     - Adjuntar los documentos de importación (factura comercial, DUA, permisos).
     - Calcular la **fecha estimada de llegada** y avisar cuando una compra pasa X días sin moverse.
     - Registrar como notas tal vez requisitos especiales de algunas máquinas estéticas. Hay que validar con Pedro si algunas necesitan permisos del Ministerio de Salud.
@@ -827,7 +827,7 @@ Versión 1
         | unitCostAmount | decimal | Lo que se pagó, que puede diferir del precio de referencia |
         | unitCostCurrency | enum |  |
         | shippingState | enum |  |
-        | trackingOrder | text |  |
+        |  Order | text |  |
         | estimatedDateArrival | date |  |
         | realDateArrival | date | Se rellena cuando pasa a estado “Entregado” |
         | notes |  |  |
@@ -899,7 +899,7 @@ Versión 1
         | unitCostAmount | decimal | Lo que se pagó, que puede diferir del precio de referencia |
         | unitCostCurrency | enum |  |
         | shippingState | enum |  |
-        | trackingOrder | text |  |
+        |  Order | text |  |
         | estimatedDateArrival | date |  |
         | realDateArrival | date | Se rellena cuando pasa a estado “Entregado” |
         | notes |  |  |
@@ -1137,7 +1137,7 @@ No arca con conexiones o integraciones directas con META Ads o cualquier otra re
 
 - Listar estados de envio
 - Definir user flows
-- Dónde se ve el tracking
+- Dónde se ve el  
 - Crear producto inventory cuando se crea el order item
 - Hacer o actualizar sitemap
 - Hacer los taskflows

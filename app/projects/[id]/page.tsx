@@ -56,13 +56,13 @@ async function ProjectDetailContent({ params }: ProjectDetailPageProps) {
 
         <article className="project-detail-enter min-w-0">
           <header className="flex flex-col gap-7 pb-20 pt-12 sm:gap-9 sm:pb-28 sm:pt-20 lg:pb-36">
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#6d6a60] sm:text-sm">
+            <p className="text-xs font-semibold uppercase  text-[#6d6a60] sm:text-sm">
               {project.category}
             </p>
             <h1 className="max-w-6xl break-words text-[clamp(3.5rem,11vw,8.5rem)] font-bold leading-[0.94] tracking-[-0.065em]">
               {project.title}
             </h1>
-            <p className="max-w-3xl text-xl leading-snug tracking-[-0.025em] sm:text-2xl lg:text-3xl">
+            <p className="  text-xl leading-snug tracking-[-0.025em] sm:text-2xl lg:text-3xl">
               {project.description}
             </p>
           </header>
@@ -112,7 +112,7 @@ async function ProjectDetailContent({ params }: ProjectDetailPageProps) {
               {project.slides.map((section, index) => (
                 <section
                   aria-labelledby={`project-section-${index}`}
-                  className="grid min-w-0 gap-8 lg:grid-cols-[minmax(14rem,0.7fr)_minmax(0,1.3fr)] lg:gap-16"
+                  className="grid min-w-0 gap-8"
                   key={`${section.title}-${index}`}
                 >
                   <div className="min-w-0">
@@ -141,14 +141,14 @@ async function ProjectDetailContent({ params }: ProjectDetailPageProps) {
                           </h3>
                         )}
                         {block.text && (
-                          <p className="max-w-3xl break-words text-base leading-relaxed sm:text-lg">
+                          <p className="  break-words text-base leading-relaxed sm:text-lg">
                             {block.text}
                           </p>
                         )}
                         {block.items && block.items.length > 0 && (
-                          <ul className="grid max-w-3xl gap-3 pl-5 text-base leading-relaxed marker:text-[#999485] sm:text-lg">
+                          <ul className="grid   gap-3 pl-5 text-base leading-relaxed marker:text-[#999485] sm:text-lg">
                             {block.items.map((item) => (
-                              <li className="break-words pl-1" key={item}>
+                              <li className="break-words list-disc pl-1" key={item}>
                                 {item}
                               </li>
                             ))}
@@ -167,7 +167,7 @@ async function ProjectDetailContent({ params }: ProjectDetailPageProps) {
               ))}
             </div>
           ) : (
-            <p className="max-w-3xl py-16 text-lg leading-relaxed text-[#55534c] sm:py-24 sm:text-xl">
+            <p className="  py-16 text-lg leading-relaxed text-[#55534c] sm:py-24 sm:text-xl">
               La información disponible para este caso se presenta en el resumen
               general.
             </p>
