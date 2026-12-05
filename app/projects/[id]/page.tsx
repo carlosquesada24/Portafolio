@@ -168,6 +168,7 @@ async function ProjectDetailContent({ params }: ProjectDetailPageProps) {
                           <ProjectImage
                             alt={block.heading ?? section.title}
                             src={block.image}
+                            type={section.type}
                           />
                         )}
                       </div>

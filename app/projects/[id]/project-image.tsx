@@ -6,14 +6,30 @@ import { useState } from "react";
 type ProjectImageProps = {
   alt: string;
   src: string;
+  type?: "flow";
 };
 
-export default function ProjectImage({ alt, src }: ProjectImageProps) {
+export default function ProjectImage({
+  alt,
+  src,
+  type,
+}: ProjectImageProps) {
   const [hasError, setHasError] = useState(false);
+  const isFlow = type === "flow";
 
   return (
-    <figure className="my-3 w-full overflow-hidden rounded-2xl border border-[#d9d5c8] bg-[#e8e5da]">
-      <div className="relative aspect-[4/3] w-full">
+    <figure
+      className={
+        isFlow
+          ? "my-3 mx-auto w-full max-w-64 overflow-hidden rounded-[1.5rem] border border-[#d9d5c8] bg-[#e8e5da]"
+          : "my-3 w-full overflow-hidden rounded-2xl border border-[#d9d5c8] bg-[#e8e5da]"
+      }
+    >
+      <div
+        className={`relative w-full ${
+          isFlow ? "aspect-[3/5]" : "aspect-[4/3]"
+        }`}
+      >
         {hasError ? (
           <div
             aria-label={alt}
