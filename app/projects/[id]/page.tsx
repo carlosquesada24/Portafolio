@@ -140,18 +140,18 @@ async function ProjectDetailContent({ params }: ProjectDetailPageProps) {
                       <div
                         className={
                           section.type === "flow"
-                            ? "flex min-w-0 flex-col gap-4 rounded-2xl border border-[#c9c5b8] bg-[#ebe8dc] p-5 sm:p-6"
+                            ? "flex min-w-0 flex-col gap-4 rounded-2xl p-5 sm:p-6"
                             : "flex min-w-0 flex-col gap-4"
                         }
                         key={blockIndex}
                       >
                         {block.heading && (
-                          <h3 className="break-words text-xl font-semibold tracking-tight sm:text-2xl">
+                          <h3 className=" break-words text-xl font-semibold tracking-tight sm:text-2xl">
                             {block.heading}
                           </h3>
                         )}
                         {block.text && (
-                          <p className="  break-words text-base leading-relaxed sm:text-lg">
+                          <p className=" break-words text-base leading-relaxed sm:text-lg">
                             {block.text}
                           </p>
                         )}

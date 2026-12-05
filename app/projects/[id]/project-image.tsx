@@ -21,8 +21,8 @@ export default function ProjectImage({
     <figure
       className={
         isFlow
-          ? "my-3 mx-auto w-full max-w-64 overflow-hidden rounded-[1.5rem] border border-[#d9d5c8] bg-[#e8e5da]"
-          : "my-3 w-full overflow-hidden rounded-2xl border border-[#d9d5c8] bg-[#e8e5da]"
+          ? "my-3 mx-auto w-full max-w-64 overflow-hidden rounded-[1.5rem] "
+          : "my-3 w-full overflow-hidden rounded-2xl "
       }
     >
       <div
