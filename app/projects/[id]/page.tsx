@@ -129,10 +129,20 @@ async function ProjectDetailContent({ params }: ProjectDetailPageProps) {
                     </h2>
                   </div>
 
-                  <div className="grid min-w-0 gap-12 sm:gap-16">
+                  <div
+                    className={
+                      section.type === "flow"
+                        ? "grid min-w-0 grid-cols-1 gap-6 lg:grid-cols-3 lg:gap-6"
+                        : "grid min-w-0 gap-12 sm:gap-16"
+                    }
+                  >
                     {section.blocks.map((block, blockIndex) => (
                       <div
-                        className="flex min-w-0 flex-col gap-4"
+                        className={
+                          section.type === "flow"
+                            ? "flex min-w-0 flex-col gap-4 rounded-2xl border border-[#c9c5b8] bg-[#ebe8dc] p-5 sm:p-6"
+                            : "flex min-w-0 flex-col gap-4"
+                        }
                         key={blockIndex}
                       >
                         {block.heading && (
