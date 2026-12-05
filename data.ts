@@ -13,6 +13,7 @@ interface ProjectBlock {
 interface ProjectSlide {
   title: string;
   subtitle?: string;
+  type?: "flow";
   blocks: ProjectBlock[];
 }
 
@@ -186,6 +187,7 @@ const portfolioProjects: PortfolioProject[] = [
       {
         title: "¿Cómo la junta registra un movimiento financiero?",
         subtitle: "Son 4 pasos y se realizan en menos de un minuto",
+        type: "flow",
         blocks: [
           {
             heading: "Paso 1",
@@ -217,6 +219,7 @@ const portfolioProjects: PortfolioProject[] = [
       {
         title: "¿Cómo la junta elimina un movimiento financiero?",
         subtitle: "Son 4 pasos y se realizan en menos de un minuto",
+        type: "flow",
         blocks: [
           {
             heading: "Paso 1",
@@ -354,6 +357,7 @@ const portfolioProjects: PortfolioProject[] = [
       },
       {
         title: "¿Cómo se crea una compra simple?",
+        type: "flow",
         blocks: [
           {
             heading: "Paso 1",
