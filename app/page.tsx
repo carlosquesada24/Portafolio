@@ -3,72 +3,62 @@ import Image from "next/image";
 import Link from "next/link";
 
 export default function Home() {
-
-
-
   return (
-    <div className="">
-
-
-      <div className="flex flex-col gap-24">
-        <section>
-        <h1 className="text-[72px] font-bold">Carlos Quesada</h1>
-        <p className="text-[48px]">
-          Portafolio web
+    <div className="flex flex-col gap-24">
+      <section className="flex items-center justify-center flex-col text-center" style={{ height: "80vh" }}>
+        <h1 className="section-page-title mb-8">
+          De caos a claridad en su negocio
+        </h1>
+        <h2 className="section-page-subtitle mb-8">
+          Al reemplazar su Excel complicado por un software simple
+        </h2>
+        <p className="mb-8">
+          Sin fórmulas, sin aprender a programar, sin dolores de cabeza
         </p>
+        <p className="mb-8">Carlos Quesada</p>
       </section>
 
-      {/* <section>
-        <h2 className="text-[48px] font-bold">Casos de estudio</h2>
-        <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
+      <section className="flex items-center justify-center flex-col text-center">
+        <h2 className="text-[48px] font-bold mb-8 leading-none">
+          Casos de estudio
+        </h2>
+        <div className="grid grid-cols-1 gap-12 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-4">
           {portfolioProjects.map((project) => (
-            <div key={project.id} className="border p-4 rounded-lg">
-              <Image
-                src={project.thumbnailURL}
-                alt={project.title}
-                width={400}
-                height={300}
-                // fill ue}
-                className="mb-4 rounded-lg object-fill"
-              />
-              <h3 className="text-xl font-semibold">{project.title}</h3>
-              <p className="text-gray-600">{project.client}</p>
-              <p>{project.description}</p>
-              <p className="text-sm text-gray-500">{project.category}</p>
-              <p className="text-sm text-gray-500">{project.projectType}</p>
-            </div>
-          ))}
-        </div>
-      </section> */}
-
-      <section>
-        <h2 className="text-[48px] font-bold">Casos de estudio</h2>
-        <div className="grid grid-cols-1 gap-12 md:grid-cols-2">
-          {portfolioProjects.map((project) => (
-            <Link key={project.id} href={`/projects/${project.id}`} className="">
-              <h3 className="text-[30px] font-semibold mb-4">{project.title}</h3>
-              
+            <Link
+              key={project.id}
+              href={`/projects/${project.id}`}
+              className=""
+            >
               <img
                 src={project.thumbnailURL}
                 alt={project.title}
                 // width={400}
                 // height={300}
                 // fill ue}
-                className="mb-4 rounded-lg object-fill"
+                className="mb-4 rounded-[12px] object-fill"
               />
-              
-              
+              <h3 className="text-[24px]">{project.title}</h3>
             </Link>
           ))}
         </div>
       </section>
 
-      <section>
+      <section className="flex items-center justify-center flex-col gap-4" style={{ height: "50vh" }}>
         <h2 className="text-[48px] font-bold">Contacto</h2>
-        <p>Correo: <a href="mailto:carlos.quesada@example.com">carlos.quesada@example.com</a></p>
-        <p>Teléfono: <a href="tel:+50684878116">+506 8487-8116</a></p>
+        <p>
+          Correo:{" "}
+          <a href="mailto:carlos.quesada@example.com">
+            carlos.quesada@example.com
+          </a>
+        </p>
+       
+        <a 
+          href="https://wa.me/50684878116" 
+          className="bg-green-500 text-white px-4 py-2 rounded-lg hover:bg-green-600"
+        >
+          Enviar mensaje por WhatsApp
+        </a>
       </section>
-      </div>
     </div>
   );
 }

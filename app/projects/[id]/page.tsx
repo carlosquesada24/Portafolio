@@ -18,7 +18,7 @@ export default function ProjectDetailPage({
   return (
     <Suspense
       fallback={
-        <main className="min-h-screen bg-[#f1efe5] px-6 py-12 text-[#30302c] sm:px-10">
+        <main className="min-h-screen px-6 py-12 sm:px-10">
           <p className="mx-auto w-full max-w-6xl" role="status">
             Cargando caso de estudio…
           </p>
@@ -45,7 +45,7 @@ async function ProjectDetailContent({ params }: ProjectDetailPageProps) {
   const nextProject = portfolioProjects[projectIndex + 1];
 
   return (
-    <main className="min-h-screen overflow-hidden bg-[#f1efe5] text-[#30302c]">
+    <main className="min-h-screen overflow-hidden">
       <div className="mx-auto w-full max-w-7xl px-6 pb-24 sm:px-10 lg:px-16">
         <Link
           className="inline-flex py-5 text-sm font-semibold underline decoration-[#858174] underline-offset-4 transition-colors hover:text-[#777365] focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#777365] motion-reduce:transition-none sm:py-7"
@@ -80,7 +80,7 @@ async function ProjectDetailContent({ params }: ProjectDetailPageProps) {
             <dl className="grid min-w-0 grid-cols-1 gap-7 sm:grid-cols-2 lg:grid-cols-3">
               {project.client && (
                 <div className="min-w-0">
-                  <dt className="mb-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#777365]">
+                  <dt className="mb-2 text-xs font-semibold uppercase  text-[#777365]">
                     Cliente
                   </dt>
                   <dd className="break-words text-lg sm:text-xl">
@@ -89,7 +89,7 @@ async function ProjectDetailContent({ params }: ProjectDetailPageProps) {
                 </div>
               )}
               <div className="min-w-0">
-                <dt className="mb-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#777365]">
+                <dt className="mb-2 text-xs font-semibold uppercase text-[#777365]">
                   Categoría
                 </dt>
                 <dd className="break-words text-lg sm:text-xl">
@@ -97,7 +97,7 @@ async function ProjectDetailContent({ params }: ProjectDetailPageProps) {
                 </dd>
               </div>
               <div className="min-w-0">
-                <dt className="mb-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#777365]">
+                <dt className="mb-2 text-xs font-semibold uppercase text-[#777365]">
                   Tipo de proyecto
                 </dt>
                 <dd className="break-words text-lg sm:text-xl">

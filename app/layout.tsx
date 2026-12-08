@@ -1,9 +1,17 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono, Inter } from "next/font/google";
+import { Geist, Geist_Mono, Inter, Poppins, Urbanist } from "next/font/google";
 import "./globals.css";
 
 
 const inter = Inter({ subsets: ['latin'] })
+const urbanist = Urbanist({ subsets: ['latin'] })
+
+const poppins = Poppins({
+subsets: ["latin"],
+weight: ["100", "200", "400", "700"],
+display: "swap",
+});
+
 
 export const metadata: Metadata = {
   title: "Carlos Quesada - Portafolio web",
@@ -14,7 +22,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="es"
-      className={`${inter.className} h-full antialiased`}
+      className={`${urbanist.className} h-full antialiased`}
     >
       <body className="min-h-full p-4">{children}</body>
     </html>

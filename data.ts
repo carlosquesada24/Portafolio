@@ -31,7 +31,7 @@ interface PortfolioProject {
 const portfolioProjects: PortfolioProject[] = [
   {
     id: 1,
-    title: "Rediseño de compra de tiquetes en línea",
+    title: "Compra de tiquetes en línea (rediseño)",
     client: "Musoc",
     description:
       "Selección de asientos de bus clara y fácil (sobre todo desde el celular)",
@@ -102,7 +102,7 @@ const portfolioProjects: PortfolioProject[] = [
   },
   {
     id: 2,
-    title: "ADI Baidambú",
+    title: "Gestión de finanzas - ADI Baidambú",
     client: "ADI Baidambú",
     description:
       "App web de transparencia comunal: finanzas claras y ubicación del bus en tiempo real para los vecinos de Baidambú.",
