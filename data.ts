@@ -105,32 +105,31 @@ const portfolioProjects: PortfolioProject[] = [
           {
             heading: "01 - Asientos difíciles de seleccionar ",
             // text: "Asiento “9” seleccionado. Teléfono celular",
-            image: "/musoc/solucion-seleccion-asientos.png",
+            image: "/musoc/antes-selector-de-asientos-smartphone.png",
             items: [
               "Los bloques de los asientos son muy pequeños y cuesta seleccionarlos desde el celular.",
               "No se distingue fácil qué asiento seleccionó el usuario y cuáles están ocupados.",
             ],
           },
 
-          {
-            heading: "02 - Error lógico",
-            // text: "Asiento “9” seleccionado. Teléfono celular",
-            image: "/musoc/solucion-seleccion-asientos.png",
-            items: [
-              "Se puede seleccionar el asiento antes de seleccionar el día y la hora.",
-              "Esto puede llevar a confusiones y errores en la selección.",
-              "Esto puede ser un problema porque Lorem. devoluciones: que la persona llegue y resulta que se tiene que devolver, comprar otro tiquete, etcétera. Incluso la propia persona que trabaja en los tiquetes tiene que trabajar extra. ",
-            ],
-          },
+          // {
+          //   heading: "02 - Error lógico",
+          //   // text: "Asiento “9” seleccionado. Teléfono celular",
+          //   image: "/musoc/solucion-seleccion-asientos.png",
+          //   items: [
+          //     "Se puede seleccionar el asiento antes de seleccionar el día y la hora.",
+          //     "Esto puede llevar a confusiones y errores en la selección.",
+          //     "Esto puede ser un problema porque Lorem. devoluciones: que la persona llegue y resulta que se tiene que devolver, comprar otro tiquete, etcétera. Incluso la propia persona que trabaja en los tiquetes tiene que trabajar extra. ",
+          //   ],
+          // },
 
           {
-            heading: "03 - Fechas no tan fáciles de entender",
+            heading: "02 - Fechas no tan fáciles de entender",
             // text: "Asiento “9” seleccionado. Teléfono celular",
-            image: "/musoc/solucion-seleccion-asientos.png",
+            image: "/musoc/antes-formulario-smartphone.png",
             items: [
               "La fecha del viaje se muestra en formato mes/día/año (09/23/2026), poco natural en Costa Rica.",
               "Por ejemplo: 09/23/2026 en vez de 'Viernes 23 de septiembre, 2026.'",
-              "Esto puede ser un problema porque",
             ],
           },
         ],
@@ -172,7 +171,7 @@ const portfolioProjects: PortfolioProject[] = [
         title: "Solución",
         blocks: [
           {
-            heading: "Solución 1",
+            heading: "01 - Más grande, más fácil",
             image: "/musoc/solucion-seleccion-asientos.png",
             items: [
               "Asientos más grandes, fáciles de tocar con el dedo en el celular.",
@@ -183,11 +182,12 @@ const portfolioProjects: PortfolioProject[] = [
             ],
           },
           {
-            heading: "Solución 2",
+            heading: "02 - Fechas sin pensar",
             image: "/musoc/solucion-formulario-paso-2.png",
             items: [
-              "Validación en orden: solo se pueden elegir asientos después de definir la fecha y el horario, lo que evita errores al final de la compra.",
+             
               'Fecha en lenguaje natural, por ejemplo "Viernes 25 de septiembre, 2026", sin fechas pasadas habilitadas.',
+              "Un texto en el cual se muestre cuántos asientos se seleccionaron correctamente. Esto para evitar tener que entrar de nuevo al componente y revisar."
             ],
           },
         ],
