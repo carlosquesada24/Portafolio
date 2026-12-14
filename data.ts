@@ -39,62 +39,156 @@ const portfolioProjects: PortfolioProject[] = [
     projectType: "Propuesta conceptual (proyecto personal)",
     thumbnailURL: "/thumbnail-proyecto-3.png",
     slides: [
+      // {
+      //   title: "Antes",
+      //   blocks: [
+      //     {
+      //       text: "La compra de tiquetes en línea del sitio web de Musoc funciona (a veces), pero el paso de seleccionar los asientos es confuso y es propenso a errores. Acá algunos problemas y puntos de mejora:",
+      //       items: [
+      //         "Los bloques de los asientos son muy pequeños y cuesta seleccionarlos desde el celular.",
+      //         "No se distingue fácil qué asiento seleccionó el usuario y cuáles están ocupados.",
+      //         "Se pueden seleccionar más asientos que la cantidad de tiquetes indicada previamente.",
+      //         'Se pueden seleccionar asientos antes de elegir el horario y la fecha. Si luego ese asiento resulta ocupado, aparece como "seleccionado" y "ocupado" a la vez, y el error solo se detecta justo antes de pagar.',
+      //         "La fecha del viaje se muestra en formato mes/día/año (09/23/2026), poco natural en Costa Rica.",
+      //       ],
+      //     },
+      //     {
+      //       heading: "Vista selección de asientos",
+      //       text: "Smartphone",
+      //       image: "/musoc/antes-selector-de-asientos-smartphone.png",
+      //     },
+      //     {
+      //       heading: "Vista selección de asientos",
+      //       text: "PC laptop",
+      //       image: "/musoc/antes-selector-de-asientos-laptop.png",
+      //     },
+      //      {
+      //       heading: "Vista del segundo paso del formulario de compra",
+      //       text: "Smartphone",
+      //       image: "/musoc/antes-formulario-smartphone.png",
+      //     },
+      //   ],
+      // },
       {
         title: "Antes",
         blocks: [
           {
             text: "La compra de tiquetes en línea del sitio web de Musoc funciona (a veces), pero el paso de seleccionar los asientos es confuso y es propenso a errores. Acá algunos problemas y puntos de mejora:",
-            items: [
-              "Los bloques de los asientos son muy pequeños y cuesta seleccionarlos desde el celular.",
-              "No se distingue fácil qué asiento seleccionó el usuario y cuáles están ocupados.",
-              "Se pueden seleccionar más asientos que la cantidad de tiquetes indicada previamente.",
-              'Se pueden seleccionar asientos antes de elegir el horario y la fecha. Si luego ese asiento resulta ocupado, aparece como "seleccionado" y "ocupado" a la vez, y el error solo se detecta justo antes de pagar.',
-              "La fecha del viaje se muestra en formato mes/día/año (09/23/2026), poco natural en Costa Rica.",
-            ],
+            // items: [
+            //   "Los bloques de los asientos son muy pequeños y cuesta seleccionarlos desde el celular.",
+            //   "No se distingue fácil qué asiento seleccionó el usuario y cuáles están ocupados.",
+            //   "Se pueden seleccionar más asientos que la cantidad de tiquetes indicada previamente.",
+            //   'Se pueden seleccionar asientos antes de elegir el horario y la fecha. Si luego ese asiento resulta ocupado, aparece como "seleccionado" y "ocupado" a la vez, y el error solo se detecta justo antes de pagar.',
+            //   "La fecha del viaje se muestra en formato mes/día/año (09/23/2026), poco natural en Costa Rica.",
+            // ],
           },
-          {
-            heading: "Vista selección de asientos",
-            text: "Smartphone",
-            image: "/musoc/antes-selector-de-asientos-smartphone.png",
-          },
-          {
-            heading: "Vista selección de asientos",
-            text: "PC laptop",
-            image: "/musoc/antes-selector-de-asientos-laptop.png",
-          },
-           {
-            heading: "Vista del segundo paso del formulario de compra",
-            text: "Smartphone",
-            image: "/musoc/antes-formulario-smartphone.png",
-          },
+          // {
+          //   heading: "Vista selección de asientos",
+          //   text: "Smartphone",
+          //   image: "/musoc/antes-selector-de-asientos-smartphone.png",
+          // },
+          // {
+          //   heading: "Vista selección de asientos",
+          //   text: "PC laptop",
+          //   image: "/musoc/antes-selector-de-asientos-laptop.png",
+          // },
+          //  {
+          //   heading: "Vista del segundo paso del formulario de compra",
+          //   text: "Smartphone",
+          //   image: "/musoc/antes-formulario-smartphone.png",
+          // },
         ],
       },
       {
+        title: "Puntos débiles, detalle uno por uno",
+        blocks: [
+          {
+            heading: "01 - Asientos difíciles de seleccionar ",
+            // text: "Asiento “9” seleccionado. Teléfono celular",
+            image: "/musoc/solucion-seleccion-asientos.png",
+            items: [
+              "Los bloques de los asientos son muy pequeños y cuesta seleccionarlos desde el celular.",
+              "No se distingue fácil qué asiento seleccionó el usuario y cuáles están ocupados.",
+            ],
+          },
+
+          {
+            heading: "02 - Error lógico",
+            // text: "Asiento “9” seleccionado. Teléfono celular",
+            image: "/musoc/solucion-seleccion-asientos.png",
+            items: [
+              "Se puede seleccionar el asiento antes de seleccionar el día y la hora.",
+              "Esto puede llevar a confusiones y errores en la selección.",
+              "Esto puede ser un problema porque Lorem. devoluciones: que la persona llegue y resulta que se tiene que devolver, comprar otro tiquete, etcétera. Incluso la propia persona que trabaja en los tiquetes tiene que trabajar extra. ",
+            ],
+          },
+
+          {
+            heading: "03 - Fechas no tan fáciles de entender",
+            // text: "Asiento “9” seleccionado. Teléfono celular",
+            image: "/musoc/solucion-seleccion-asientos.png",
+            items: [
+              "La fecha del viaje se muestra en formato mes/día/año (09/23/2026), poco natural en Costa Rica.",
+              "Por ejemplo: 09/23/2026 en vez de 'Viernes 23 de septiembre, 2026.'",
+              "Esto puede ser un problema porque",
+            ],
+          },
+        ],
+      },
+      // {
+      //   title: "Solución",
+      //   blocks: [
+      //     {
+      //       text: "Rediseñé el selector de asientos y el formulario de compra con estas mejoras:",
+      //       items: [
+      //         "Asientos más grandes, fáciles de tocar con el dedo en el celular.",
+      //         "Colores claros para identificar el estado de selección de cada bloque: gris para disponible, verde para seleccionado y rojo para no disponible, con una leyenda visible arriba.",
+      //         "Explicación simple de los colores por estado de selección",
+      //         "Contador de asientos seleccionados, para no tener que buscar en el mapa del bus.",
+      //         "Validación en orden: solo se pueden elegir asientos después de definir la fecha y el horario, lo que evita errores al final de la compra.",
+      //         'Fecha en lenguaje natural, por ejemplo "Viernes 25 de septiembre, 2026", sin fechas pasadas habilitadas.',
+      //       ],
+      //     },
+      //     {
+      //       text: "Como beneficio, el cliente compra con menos dudas y menos errores, y la empresa reduce las ventas que fallan en el último paso.",
+      //     },
+      //     {
+      //       heading: "Nueva vista - Selección de asientos",
+      //       text: "Asiento “9” seleccionado. Teléfono celular",
+      //       image: "/musoc/solucion-seleccion-asientos.png",
+      //       items: [
+      //         "Ejemplo",
+      //       ],
+      //     },
+      //     {
+      //       heading: "Nueva vista - Formulario paso 2",
+      //       text: "Asiento seleccionado. Teléfono celular",
+      //       image: "/musoc/solucion-formulario-paso-2.png",
+      //     },
+      //   ],
+      // },
+
+        {
         title: "Solución",
         blocks: [
           {
-            text: "Rediseñé el selector de asientos y el formulario de compra con estas mejoras:",
+            heading: "Solución 1",
+            image: "/musoc/solucion-seleccion-asientos.png",
             items: [
               "Asientos más grandes, fáciles de tocar con el dedo en el celular.",
               "Colores claros para identificar el estado de selección de cada bloque: gris para disponible, verde para seleccionado y rojo para no disponible, con una leyenda visible arriba.",
               "Explicación simple de los colores por estado de selección",
               "Contador de asientos seleccionados, para no tener que buscar en el mapa del bus.",
-              "Validación en orden: solo se pueden elegir asientos después de definir la fecha y el horario, lo que evita errores al final de la compra.",
-              'Fecha en lenguaje natural, por ejemplo "Viernes 25 de septiembre, 2026", sin fechas pasadas habilitadas.',
+              
             ],
           },
           {
-            text: "Como beneficio, el cliente compra con menos dudas y menos errores, y la empresa reduce las ventas que fallan en el último paso.",
-          },
-          {
-            heading: "Nueva vista - Selección de asientos",
-            text: "Asiento “9” seleccionado. Teléfono celular",
-            image: "/musoc/solucion-seleccion-asientos.png",
-          },
-          {
-            heading: "Nueva vista - Formulario paso 2",
-            text: "Asiento seleccionado. Teléfono celular",
+            heading: "Solución 2",
             image: "/musoc/solucion-formulario-paso-2.png",
+            items: [
+              "Validación en orden: solo se pueden elegir asientos después de definir la fecha y el horario, lo que evita errores al final de la compra.",
+              'Fecha en lenguaje natural, por ejemplo "Viernes 25 de septiembre, 2026", sin fechas pasadas habilitadas.',
+            ],
           },
         ],
       },
@@ -275,7 +369,8 @@ const portfolioProjects: PortfolioProject[] = [
               "Las compras pueden gestionarse en Alibaba, AliExpress, Temu o Amazon.",
               "El sistema descrito en la documentación es una herramienta web interna para organizar clientes, productos, compras y pedidos.",
             ],
-            image: "/chinese-purchases-platform/informacion-entre-varios-lugares.jpg",
+            image:
+              "/chinese-purchases-platform/informacion-entre-varios-lugares.jpg",
           },
         ],
       },
@@ -329,7 +424,8 @@ const portfolioProjects: PortfolioProject[] = [
               "Dar seguimiento al estado de envío de cada producto, con su número de guía y fecha estimada de llegada, y facilitar la consulta de lo que tiene pendiente cada cliente.",
               "Explorar una vista de cliente con una línea de tiempo simple y solo la información autorizada para compartir.",
             ],
-            image: "/chinese-purchases-platform/multiples-plataformas-por-compra.jpg",
+            image:
+              "/chinese-purchases-platform/multiples-plataformas-por-compra.jpg",
           },
           {
             heading: "Mejoras para etapas posteriores",
@@ -364,32 +460,38 @@ const portfolioProjects: PortfolioProject[] = [
           {
             heading: "Paso 1",
             text: "Clickear el botón “Agregar compra” debajo del título “Todas las compras",
-            image: "/chinese-purchases-platform/flujo-1/crear-compra-paso-1.png",
+            image:
+              "/chinese-purchases-platform/flujo-1/crear-compra-paso-1.png",
           },
           {
             heading: "Paso 2",
             text: "Rellenar la información principal del formulario y clickear “Siguiente”",
-            image: "/chinese-purchases-platform/flujo-1/crear-compra-paso-2.png",
+            image:
+              "/chinese-purchases-platform/flujo-1/crear-compra-paso-2.png",
           },
           {
             heading: "Paso 3",
             text: "Seleccionar si es una compra de una o múltiples plataformas y clickear “Crear”",
-            image: "/chinese-purchases-platform/flujo-1/crear-compra-paso-3.png",
+            image:
+              "/chinese-purchases-platform/flujo-1/crear-compra-paso-3.png",
           },
           {
             heading: "Paso 4",
             text: "Agregar los productos",
-            image: "/chinese-purchases-platform/flujo-1/crear-compra-paso-4.png",
+            image:
+              "/chinese-purchases-platform/flujo-1/crear-compra-paso-4.png",
           },
           {
             heading: "Paso 5",
             text: "Rellenar la información de cada producto en específico al clickear la tarjeta de cada uno",
-            image: "/chinese-purchases-platform/flujo-1/crear-compra-paso-5.png",
+            image:
+              "/chinese-purchases-platform/flujo-1/crear-compra-paso-5.png",
           },
           {
             heading: "Paso 6",
             text: "Rellenar la información de pago y clickear el botón 'Guardar compra'",
-            image: "/chinese-purchases-platform/flujo-1/crear-compra-paso-6.png",
+            image:
+              "/chinese-purchases-platform/flujo-1/crear-compra-paso-6.png",
           },
           // {
           //   heading: "Wireframe",

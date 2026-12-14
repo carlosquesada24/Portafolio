@@ -156,7 +156,8 @@ async function ProjectDetailContent({ params }: ProjectDetailPageProps) {
                             {block.text}
                           </p>
                         )}
-                        {block.items && block.items.length > 0 && (
+                       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                         {block.items && block.items.length > 0 && (
                           <ul className="grid   gap-3 pl-5 text-base leading-relaxed marker:text-[#999485] sm:text-lg">
                             {block.items.map((item) => (
                               <li className="break-words list-disc pl-1" key={item}>
@@ -171,7 +172,8 @@ async function ProjectDetailContent({ params }: ProjectDetailPageProps) {
                             src={block.image}
                             type={section.type}
                           />
-                        )}
+                        )}  
+                       </div>
                       </div>
                     ))}
                   </div>
