@@ -8,6 +8,11 @@
   --foreground: #302F2C;
 }
 
+
+img {
+  border-radius: 32px; /* rounded-lg */
+}
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);

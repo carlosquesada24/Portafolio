@@ -275,6 +275,7 @@ const portfolioProjects: PortfolioProject[] = [
               "Las compras pueden gestionarse en Alibaba, AliExpress, Temu o Amazon.",
               "El sistema descrito en la documentación es una herramienta web interna para organizar clientes, productos, compras y pedidos.",
             ],
+            image: "/chinese-purchases-platform/informacion-entre-varios-lugares.jpg",
           },
         ],
       },
@@ -328,6 +329,7 @@ const portfolioProjects: PortfolioProject[] = [
               "Dar seguimiento al estado de envío de cada producto, con su número de guía y fecha estimada de llegada, y facilitar la consulta de lo que tiene pendiente cada cliente.",
               "Explorar una vista de cliente con una línea de tiempo simple y solo la información autorizada para compartir.",
             ],
+            image: "/chinese-purchases-platform/multiples-plataformas-por-compra.jpg",
           },
           {
             heading: "Mejoras para etapas posteriores",

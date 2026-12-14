@@ -56,9 +56,9 @@ async function ProjectDetailContent({ params }: ProjectDetailPageProps) {
 
         <article className="project-detail-enter min-w-0">
           <header className="flex flex-col gap-7 pb-20 pt-12 sm:gap-9 sm:pb-28 sm:pt-20 lg:pb-36">
-            <p className="text-xs font-semibold uppercase  text-[#6d6a60] sm:text-sm">
+            {/* <p className="text-xs font-semibold uppercase  text-[#6d6a60] sm:text-sm">
               {project.category}
-            </p>
+            </p> */}
             <h1 className="max-w-6xl break-words text-[clamp(3.5rem,11vw,8.5rem)] font-bold leading-[0.94] tracking-[-0.065em]">
               {project.title}
             </h1>
@@ -69,14 +69,15 @@ async function ProjectDetailContent({ params }: ProjectDetailPageProps) {
 
           <section
             aria-labelledby="project-overview"
-            className="border-y border-[#c9c5b8] py-8 sm:py-10"
+            className=" py-8 sm:py-10"
           >
-            <h2
+            {/* <h2
               className="mb-7 text-2xl font-semibold tracking-tight sm:mb-9 sm:text-3xl"
               id="project-overview"
             >
               Información general
-            </h2>
+            </h2> */}
+        
             <dl className="grid min-w-0 grid-cols-1 gap-7 sm:grid-cols-2 lg:grid-cols-3">
               {project.client && (
                 <div className="min-w-0">
@@ -117,7 +118,7 @@ async function ProjectDetailContent({ params }: ProjectDetailPageProps) {
                 >
                   <div className="min-w-0">
                     {section.subtitle && (
-                      <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#777365] sm:text-sm">
+                      <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#858585] dark:text-[#b5b5b5] sm:text-sm">
                         {section.subtitle}
                       </p>
                     )}

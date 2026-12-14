@@ -27,7 +27,7 @@ export default function Home() {
             <Link
               key={project.id}
               href={`/projects/${project.id}`}
-              className=""
+              className="hover:text-[#777365]  transition-colors duration-300"
             >
               <img
                 src={project.thumbnailURL}
@@ -35,7 +35,7 @@ export default function Home() {
                 // width={400}
                 // height={300}
                 // fill ue}
-                className="mb-4 rounded-[12px] object-fill"
+                className="hover:brightness-70 duration-300 mb-4 rounded-[12px] object-fill "
               />
               <h3 className="text-[24px]">{project.title}</h3>
             </Link>

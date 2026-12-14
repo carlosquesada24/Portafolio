@@ -62,7 +62,7 @@ export default function ProjectImage({
         ) : (
           <Image
             alt={alt}
-            className="object-contain"
+            className="object-contain border-[32px]"
             fill
             onError={() => setHasError(true)}
             sizes="(max-width: 768px) 100vw, 900px"
@@ -71,5 +71,7 @@ export default function ProjectImage({
         )}
       </div>
     </figure>
+
+   
   );
 }
