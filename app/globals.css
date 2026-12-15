@@ -9,9 +9,7 @@
 }
 
 
-img {
-  border-radius: 32px; /* rounded-lg */
-}
+
 
 @theme inline {
   --color-background: var(--background);
@@ -107,6 +105,12 @@ body {
   } */
 
   
+  img {
+    height: 100px;
+    width: 100px;
+    border-radius: 32px; /* rounded-lg */
+    border-width: 2px; /* border-8 */
+  }
 
   /* Project Cards */
   .project-card-title {

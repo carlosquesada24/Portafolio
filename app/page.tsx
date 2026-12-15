@@ -47,8 +47,8 @@ export default function Home() {
         <h2 className="text-[48px] font-bold">Contacto</h2>
         <p>
           Correo:{" "}
-          <a href="mailto:carlos.quesada@example.com">
-            carlos.quesada@example.com
+          <a href="mailto:carlos.quesada.jobs@gmail.com">
+            carlos.quesada.jobs@gmail.com
           </a>
         </p>
        
