@@ -55,11 +55,11 @@ async function ProjectDetailContent({ params }: ProjectDetailPageProps) {
         </Link>
 
         <article className="project-detail-enter min-w-0">
-          <header className="flex flex-col gap-7 pb-20 pt-12 sm:gap-9 sm:pb-28 sm:pt-20 md:items-center md:text-center lg:pb-36">
+          <header className="flex flex-col items-center gap-7 pb-20 pt-12 text-center sm:gap-9 sm:pb-28 sm:pt-20 lg:pb-36">
             {/* <p className="text-xs font-semibold uppercase  text-[#6d6a60] sm:text-sm">
               {project.category}
             </p> */}
-            <h1 className="max-w-6xl break-words text-[clamp(3.5rem,11vw,8.5rem)] font-bold leading-[0.94] tracking-[-0.065em] md:mx-auto">
+            <h1 className="mx-auto max-w-6xl break-words text-[clamp(3.5rem,11vw,8.5rem)] font-bold leading-[0.94] tracking-[-0.065em]">
               {project.title}
             </h1>
             <p className="  text-xl leading-snug tracking-[-0.025em] sm:text-2xl lg:text-3xl">
@@ -80,7 +80,7 @@ async function ProjectDetailContent({ params }: ProjectDetailPageProps) {
         
             <dl className="grid min-w-0 grid-cols-1 gap-7 sm:grid-cols-2 lg:grid-cols-3">
               {project.client && (
-                <div className="min-w-0 md:text-center">
+                <div className="min-w-0 text-center">
                   <dt className="mb-2 text-xs font-semibold uppercase  text-[#777365]">
                     Cliente
                   </dt>
@@ -89,7 +89,7 @@ async function ProjectDetailContent({ params }: ProjectDetailPageProps) {
                   </dd>
                 </div>
               )}
-              <div className="min-w-0 md:text-center">
+              <div className="min-w-0 text-center">
                 <dt className="mb-2 text-xs font-semibold uppercase text-[#777365]">
                   Categoría
                 </dt>
@@ -97,7 +97,7 @@ async function ProjectDetailContent({ params }: ProjectDetailPageProps) {
                   {project.category}
                 </dd>
               </div>
-              <div className="min-w-0 md:text-center">
+              <div className="min-w-0 text-center">
                 <dt className="mb-2 text-xs font-semibold uppercase text-[#777365]">
                   Tipo de proyecto
                 </dt>
@@ -116,7 +116,7 @@ async function ProjectDetailContent({ params }: ProjectDetailPageProps) {
                   className="grid min-w-0 gap-8"
                   key={`${section.title}-${index}`}
                 >
-                  <div className="min-w-0 md:text-center">
+                  <div className="min-w-0 text-center">
                     {section.subtitle && (
                       <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#858585] dark:text-[#b5b5b5] sm:text-sm">
                         {section.subtitle}
@@ -141,8 +141,8 @@ async function ProjectDetailContent({ params }: ProjectDetailPageProps) {
                       <div
                         className={
                           section.type === "flow"
-                            ? "flex min-w-0 flex-col gap-4 rounded-2xl p-5 sm:p-6 md:items-center md:text-center"
-                            : "flex min-w-0 flex-col gap-4 md:items-center md:text-center"
+                            ? "flex min-w-0 flex-col items-center gap-4 rounded-2xl p-5 text-center sm:p-6"
+                            : "flex min-w-0 flex-col items-center gap-4 text-center"
                         }
                         key={blockIndex}
                       >
@@ -158,9 +158,9 @@ async function ProjectDetailContent({ params }: ProjectDetailPageProps) {
                         )}
                        <div className="grid flex-col-1 md:flex-col-1 gap-4">
                          {block.items && block.items.length > 0 && (
-                          <ul className="flex flex-col gap-3 pl-5 text-base leading-relaxed marker:text-[#999485] sm:text-lg md:mx-auto md:w-fit md:text-center">
+                          <ul className="mx-auto flex w-fit flex-col gap-3 pl-5 text-center text-base leading-relaxed marker:text-[#999485] sm:text-lg">
                             {block.items.map((item) => (
-                              <li className="break-words list-disc md:list-disc list-inside pl-1" key={item}>
+                              <li className="break-words list-disc pl-1" key={item}>
                                 {item}
                               </li>
                             ))}
@@ -181,7 +181,7 @@ async function ProjectDetailContent({ params }: ProjectDetailPageProps) {
               ))}
             </div>
           ) : (
-            <p className="  py-16 text-lg leading-relaxed text-[#55534c] sm:py-24 sm:text-xl md:text-center">
+            <p className="py-16 text-center text-lg leading-relaxed text-[#55534c] sm:py-24 sm:text-xl">
               La información disponible para este caso se presenta en el resumen
               general.
             </p>
