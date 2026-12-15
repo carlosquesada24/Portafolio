@@ -106,8 +106,7 @@ body {
 
   
   img {
-    height: 100px;
-    width: 100px;
+    
     border-radius: 32px; /* rounded-lg */
     border-width: 2px; /* border-8 */
   }

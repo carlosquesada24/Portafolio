@@ -214,6 +214,7 @@ const portfolioProjects: PortfolioProject[] = [
               "Aumentar la confianza frente al pueblo al comunicar la información sobre las finanzas y los proyectos de forma clara y transparente",
               "Ordenar la información de las mismas áreas al simplificar y sistematizar para que no sea doloroso la gestión y poder tomar mejores decisiones",
             ],
+            image: "/adi-baidambu/caos vs orden en finanzas.svg",
           },
           {
             heading: "Los vecinos de Baidambú",
@@ -244,6 +245,7 @@ const portfolioProjects: PortfolioProject[] = [
               "Deja muchos datos importantes por fuera.",
               "La interfaz de usuario es accesible desde la computadora, no desde el celular",
             ],
+            image: "/adi-baidambu/Mockup desktop ADI CR.png",
           },
           {
             heading: "Puntos de mejora",
@@ -389,6 +391,7 @@ const portfolioProjects: PortfolioProject[] = [
               "Los productos de una misma compra deben asignarse a sus respectivos clientes.",
               "La consulta de avances depende de revisar varias fuentes y reconstruir el contexto.",
             ],
+            image: "/chinese-purchases-platform/No se vinculan los productos comprados por cliente.png",
           },
         ],
       },
@@ -408,6 +411,14 @@ const portfolioProjects: PortfolioProject[] = [
               "Las plataformas revisadas se enfocan en la compra individual y no en coordinar una compra para varios clientes ni mostrar a cada persona solo el avance de su pedido.",
               "El trabajo de los socios desde el celular contrasta con experiencias orientadas principalmente a computadora.",
             ],
+            image: "/chinese-purchases-platform/Aliexpress - View orders - Awaiting delivery - Desktop.png"
+          },
+           {
+            heading: "Fortalezas y fricciones observadas",
+            items: [
+              "Amazon cuenta con una lógica de compra completa, pero sus vistas de gestión y seguimiento se perciben cargadas de información y poco prácticas para el trabajo móvil.",
+            ],
+            image: "/chinese-purchases-platform/Aliexpress - View orders Finished - Desktop.png"
           },
         ],
       },
