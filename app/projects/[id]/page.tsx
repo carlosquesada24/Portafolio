@@ -69,7 +69,7 @@ async function ProjectDetailContent({ params }: ProjectDetailPageProps) {
 
           <section
             aria-labelledby="project-overview"
-            className=" py-8 sm:py-10"
+            className=" py-8 sm:py-10 w-full"
           >
             {/* <h2
               className="mb-7 text-2xl font-semibold tracking-tight sm:mb-9 sm:text-3xl"
@@ -109,7 +109,7 @@ async function ProjectDetailContent({ params }: ProjectDetailPageProps) {
           </section>
 
           {project.slides.length > 0 ? (
-            <div className="flex flex-col gap-24 pt-20 sm:gap-32 sm:pt-28">
+            <div className="flex flex-col gap-24 pt-20 w-full sm:gap-32 sm:pt-28">
               {project.slides.map((section, index) => (
                 <section
                   aria-labelledby={`project-section-${index}`}
@@ -156,9 +156,9 @@ async function ProjectDetailContent({ params }: ProjectDetailPageProps) {
                             {block.text}
                           </p>
                         )}
-                       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                       <div className="grid flex-col-1 md:flex-col-1 gap-4">
                          {block.items && block.items.length > 0 && (
-                          <ul className="grid   gap-3 pl-5 text-base leading-relaxed marker:text-[#999485] sm:text-lg">
+                          <ul className="flex flex-col gap-3 pl-5 text-base leading-relaxed marker:text-[#999485] sm:text-lg">
                             {block.items.map((item) => (
                               <li className="break-words list-disc pl-1" key={item}>
                                 {item}
