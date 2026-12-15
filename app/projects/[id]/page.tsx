@@ -160,7 +160,7 @@ async function ProjectDetailContent({ params }: ProjectDetailPageProps) {
                          {block.items && block.items.length > 0 && (
                           <ul className="flex flex-col gap-3 pl-5 text-base leading-relaxed marker:text-[#999485] sm:text-lg md:mx-auto md:w-fit md:text-center">
                             {block.items.map((item) => (
-                              <li className="break-words list-disc pl-1" key={item}>
+                              <li className="break-words list-disc md:list-disc list-inside pl-1" key={item}>
                                 {item}
                               </li>
                             ))}
