@@ -2,11 +2,12 @@
 
 import Image from "next/image";
 import { useState } from "react";
+import type { SlideType } from "@/data/projects";
 
 type ProjectImageProps = {
   alt: string;
   src: string;
-  type?: "flow";
+  type?: SlideType;
 };
 
 export default function ProjectImage({ alt, src, type }: ProjectImageProps) {

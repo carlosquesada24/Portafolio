@@ -1,4 +1,4 @@
-import portfolioProjects from "@/data";
+import portfolioProjects from "@/data/projects";
 import Image from "next/image";
 import Link from "next/link";
 
