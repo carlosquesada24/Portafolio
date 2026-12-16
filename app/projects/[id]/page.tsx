@@ -147,12 +147,12 @@ async function ProjectDetailContent({ params }: ProjectDetailPageProps) {
                         key={blockIndex}
                       >
                         {block.heading && (
-                          <h3 className=" break-words text-xl font-semibold tracking-tight sm:text-2xl">
+                          <h3 className={`${section.type === "flow" ? "text-3xl" : ""} break-words font-semibold tracking-tight sm:text-2xl`}>
                             {block.heading}
                           </h3>
                         )}
                         {block.text && (
-                          <p className=" break-words text-base leading-relaxed sm:text-lg">
+                          <p className={`${section.type === "flow" ? "text-[10px]" : ""} break-words leading-relaxed`}>
                             {block.text}
                           </p>
                         )}
@@ -160,7 +160,7 @@ async function ProjectDetailContent({ params }: ProjectDetailPageProps) {
                          {block.items && block.items.length > 0 && (
                           <ul className="mx-auto flex w-fit flex-col gap-3 pl-5 text-center text-base leading-relaxed marker:text-[#999485] sm:text-lg">
                             {block.items.map((item) => (
-                              <li className="break-words list-disc pl-1" key={item}>
+                              <li className="break-words list-disc list-inside pl-1" key={item}>
                                 {item}
                               </li>
                             ))}
