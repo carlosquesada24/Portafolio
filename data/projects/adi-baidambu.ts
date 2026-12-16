@@ -28,9 +28,7 @@ const adiBaidambu: PortfolioProject = {
               "Facilitar la toma del bus para evitar llegar tarde o alistarse en carreras al tener claridad consultando desde el celular por dónde va el bus y cuándo llega.",
               "Tener claridad en qué se destina el dinero de la comunidad.",
             ],
-          },
-          {
-            text: "Transparencia en las finanzas y en los proyectos, a la vista de todos.",
+            image: "/adi-baidambu/llegar-tarde-al-bus.png",
           },
         ],
       },
@@ -41,15 +39,18 @@ const adiBaidambu: PortfolioProject = {
           {
             heading: "Fortalezas",
             items: [
-              "Ya tiene ciertas funcionalidades hechas",
+              "Ya tiene ciertas funcionalidades hechas aunque demasiado básicas",
+              "Posee gráficos para ver la evolución de los ingresos y egresos (por separado) por período de 30 días solamente",
               "Está enfocados para ver cierta información lo más absurdamente posible",
             ],
           },
           {
             heading: "Debilidades",
             items: [
-              "Deja muchos datos importantes por fuera.",
+              "Queda corta la información que se muestra porque es muy básica y limitada, por ejemplo: categoría de transacción, a qué proyecto o meta está destinado, quién y cuándo lo cargó.",
+              "Pensado para registrar datos y no para entender a mejor profundidad el negocio.",
               "La interfaz de usuario es accesible desde la computadora, no desde el celular",
+              "No tiene la funcionalidad del bus, ni por mapa/GPS en tiempo real ni por mensajes de texto simples para saber cuándo llega el bus a la parada inicial y cuando parte.",
             ],
             image: "/adi-baidambu/Mockup desktop ADI CR.png",
           },
@@ -58,6 +59,9 @@ const adiBaidambu: PortfolioProject = {
             items: [
               "Detallar más la información de las transacciones, que no sea un simple título, monto y tipo de transacción. Sino que se puedan asociar los proyectos o que tal vez se pueda ver incluso quién fue el que cargó la transacción, dónde fue, etcétera",
               "Será una interfaz visual accesible para ingresar desde el celular y no tener que verlo solo desde la computadora y poder consultar la información fácilmente desde una reunión presencialmente, además de más bonita",
+              "Agregar más gráficos como: evolución de rentabilidad (ingresos menos egresos), Agregar más períodos como: 1 mes, 3 meses, 6 meses, 1 año, 2 años, 5 años y todo el tiempo.",
+              "Agregar más filtros como: por título, por proyecto, por categoría, por tipo de transacción y por usuario que cargó la transacción.",
+              "Agregar una paginación para evitar cargar todas las transacciones de un solo golpe."
             ],
           },
         ],
