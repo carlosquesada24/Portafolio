@@ -11,9 +11,9 @@ export const text = {
   lead: "text-xl sm:text-2xl lg:text-3xl leading-snug tracking-[-0.025em]",
   eyebrow:
     "text-xs sm:text-sm font-semibold uppercase text-[#858585] dark:text-[#b5b5b5]",
-  h2: "text-3xl sm:text-4xl lg:text-5xl font-semibold leading-tight tracking-[-0.04em]",
-  h3: "text-xl sm:text-2xl font-semibold tracking-tight",
-  body: "text-base sm:text-base leading-relaxed", // ete
+  h2: "w-full text-3xl sm:text-4xl lg:text-5xl font-semibold leading-tight tracking-[-0.04em]",
+  h3: "w-full text-xl sm:text-2xl font-semibold tracking-tight",
+  body: "w-full text-base sm:text-base leading-relaxed", // ete
   small: "text-sm leading-relaxed text-[#55534c]",
   label: "text-xs font-semibold uppercase text-[#777365]",
   metaValue: "text-md sm:text-xl",
