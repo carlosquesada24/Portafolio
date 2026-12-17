@@ -18,7 +18,7 @@ export function ProjectNav({ previousProject, nextProject }: ProjectNavProps) {
           className="group flex max-w-[45%] flex-col gap-2 text-left transition-colors hover:text-[#777365] focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#777365] motion-reduce:transition-none"
           href={`/projects/${previousProject.id}`}
         >
-          <span className={text.navLabel}>← Caso anterior</span>
+          <span className={text.navLabel}>Caso anterior</span>
           <span className={`break-words ${text.navTitle}`}>
             {previousProject.title}
           </span>
@@ -32,7 +32,7 @@ export function ProjectNav({ previousProject, nextProject }: ProjectNavProps) {
           className="group ml-auto flex max-w-[45%] flex-col gap-2 text-right transition-colors hover:text-[#777365] focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#777365] motion-reduce:transition-none"
           href={`/projects/${nextProject.id}`}
         >
-          <span className={text.navLabel}>Siguiente caso →</span>
+          <span className={text.navLabel}>Siguiente caso</span>
           <span className={`break-words ${text.navTitle}`}>
             {nextProject.title}
           </span>

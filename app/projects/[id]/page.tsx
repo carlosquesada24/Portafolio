@@ -49,13 +49,13 @@ async function ProjectDetailContent({ params }: ProjectDetailPageProps) {
   const nextProject = portfolioProjects[projectIndex + 1];
 
   return (
-    <main className="min-h-screen overflow-hidden">
+    <main className="min-h-screen overflow-hidden text-pretty">
       <div className="mx-auto w-full max-w-7xl px-6 pb-24 sm:px-10 lg:px-16">
         <Link
           className="inline-flex py-5 text-sm font-semibold underline decoration-[#858174] underline-offset-4 transition-colors hover:text-[#777365] focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#777365] motion-reduce:transition-none sm:py-7"
           href="/"
         >
-          Volver al portafolio
+          Volver al inicio
         </Link>
 
         <article className="project-detail-enter min-w-0">

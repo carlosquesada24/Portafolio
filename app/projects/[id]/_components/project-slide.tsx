@@ -10,7 +10,7 @@ type ProjectSlideProps = {
 
 export function ProjectSlide({ slide, index }: ProjectSlideProps) {
   const layout = slideLayouts[slide.type ?? "content"];
-
+  console.log({layout})
   return (
     <section
       aria-labelledby={`project-section-${index}`}

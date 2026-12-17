@@ -1,4 +1,5 @@
 import portfolioProjects from "@/data/projects";
+import { text } from "@/lib/typography";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -6,10 +7,10 @@ export default function Home() {
   return (
     <div className="flex flex-col gap-24">
       <section className="flex items-center justify-center flex-col text-center" style={{ height: "80vh" }}>
-        <h1 className="section-page-title mb-8">
+        <h1 className={text.mainBanner.bannerTitle}>
           De caos a claridad en su negocio
         </h1>
-        <h2 className="section-page-subtitle mb-8">
+        <h2 className={text.mainBanner.bannerSubtitle}>
           Al reemplazar su Excel complicado por un software simple
         </h2>
         <p className="mb-8">
@@ -37,7 +38,7 @@ export default function Home() {
                 // fill ue}
                 className="hover:brightness-70 duration-300 mb-4 rounded-[12px] object-fill "
               />
-              <h3 className="text-[24px]">{project.title}</h3>
+              <h3 className={text.projectsCard.title}>{project.title}</h3>
             </Link>
           ))}
         </div>

@@ -11,7 +11,7 @@ export default function ProjectNotFound() {
         El proyecto que buscas no está disponible.
       </p>
       <Link className="underline underline-offset-4" href="/">
-        Volver al portafolio
+        Volver al inicio
       </Link>
     </main>
   );

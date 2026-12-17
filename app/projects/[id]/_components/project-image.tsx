@@ -19,7 +19,8 @@ export default function ProjectImage({ alt, src, type }: ProjectImageProps) {
      alt={alt}
       className="mx-auto self-center justify-self-center object-contain border-[32px]"
       onError={() => setHasError(true)}
-      style={{ width: "auto", height: "600px", borderWidth: "0px", borderRadius: "0px" }}
+      style={{ width: "100%", height: "auto", borderWidth: "0px", borderRadius: "0px" }}
+      // style={{ width: "auto", height: "300px", borderWidth: "0px", borderRadius: "0px" }}
       src={src}
     />
   );
