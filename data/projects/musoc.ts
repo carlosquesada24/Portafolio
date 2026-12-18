@@ -11,33 +11,18 @@ const musoc: PortfolioProject = {
     thumbnailURL: "/musoc/thumbnail-1.webp",
     slides: [
       {
-        title: "Antes",
+        title: "El problema",
         blocks: [
           {
-            text: "La compra de tiquetes en línea del sitio web de Musoc funciona (a veces), pero el paso de seleccionar los asientos es confuso y es propenso a errores. Acá algunos problemas y puntos de mejora:",
-            // items: [
-            //   "Los bloques de los asientos son muy pequeños y cuesta seleccionarlos desde el celular.",
-            //   "No se distingue fácil qué asiento seleccionó el usuario y cuáles están ocupados.",
-            //   "Se pueden seleccionar más asientos que la cantidad de tiquetes indicada previamente.",
-            //   'Se pueden seleccionar asientos antes de elegir el horario y la fecha. Si luego ese asiento resulta ocupado, aparece como "seleccionado" y "ocupado" a la vez, y el error solo se detecta justo antes de pagar.',
-            //   "La fecha del viaje se muestra en formato mes/día/año (09/23/2026), poco natural en Costa Rica.",
-            // ],
+            // text: "La compra de tiquetes en línea del sitio web de Musoc funciona (a veces), pero el paso de seleccionar los asientos es confuso y es propenso a errores. Acá algunos problemas y puntos de mejora:",
+            items: [
+              "Externo: en el sitio de Musoc, el paso de escoger asientos es confuso. Los bloques son tan pequeños que muchas veces el primer toque no los selecciona, y cuesta distinguir cuál asiento escogiste y cuáles están ocupados. La fecha aparece como 09/23/2026 (mes/día/año), un formato poco natural en Costa Rica.",
+              "Interno: te deja con la duda y es frustrante. Tocás varias veces sin saber si funcionó, revisás de nuevo el mapa del bus y no terminás de confiar en que escogiste bien el asiento o la fecha. Una compra de 2 minutos se convierte en estrés.",
+              "Filosófico: comprar un tiquete debería ser lo más fácil del viaje y del día. Nadie debería sentirse torpe por no poder usar un formulario ni resolver el problema de seleccionar o de comprar el tiquete cuando ya deporsí en su día a día podría destinar esos recursos escasoz a resolver los problemas de su vida o negocio o trabajo.",
+              // 'Se pueden seleccionar asientos antes de elegir el horario y la fecha. Si luego ese asiento resulta ocupado, aparece como "seleccionado" y "ocupado" a la vez, y el error solo se detecta justo antes de pagar.',
+              // "La fecha del viaje se muestra en formato mes/día/año (09/23/2026), poco natural en Costa Rica.",
+            ],
           },
-          // {
-          //   heading: "Vista selección de asientos",
-          //   text: "Smartphone",
-          //   image: "/musoc/antes-selector-de-asientos-smartphone.png",
-          // },
-          // {
-          //   heading: "Vista selección de asientos",
-          //   text: "PC laptop",
-          //   image: "/musoc/antes-selector-de-asientos-laptop.png",
-          // },
-          //  {
-          //   heading: "Vista del segundo paso del formulario de compra",
-          //   text: "Smartphone",
-          //   image: "/musoc/antes-formulario-smartphone.png",
-          // },
         ],
       },
       {
@@ -75,60 +60,36 @@ const musoc: PortfolioProject = {
           },
         ],
       },
-      // {
-      //   title: "Solución",
-      //   blocks: [
-      //     {
-      //       text: "Rediseñé el selector de asientos y el formulario de compra con estas mejoras:",
-      //       items: [
-      //         "Asientos más grandes, fáciles de tocar con el dedo en el celular.",
-      //         "Colores claros para identificar el estado de selección de cada bloque: gris para disponible, verde para seleccionado y rojo para no disponible, con una leyenda visible arriba.",
-      //         "Explicación simple de los colores por estado de selección",
-      //         "Contador de asientos seleccionados, para no tener que buscar en el mapa del bus.",
-      //         "Validación en orden: solo se pueden elegir asientos después de definir la fecha y el horario, lo que evita errores al final de la compra.",
-      //         'Fecha en lenguaje natural, por ejemplo "Viernes 25 de septiembre, 2026", sin fechas pasadas habilitadas.',
-      //       ],
-      //     },
-      //     {
-      //       text: "Como beneficio, el cliente compra con menos dudas y menos errores, y la empresa reduce las ventas que fallan en el último paso.",
-      //     },
-      //     {
-      //       heading: "Nueva vista - Selección de asientos",
-      //       text: "Asiento “9” seleccionado. Teléfono celular",
-      //       image: "/musoc/solucion-seleccion-asientos.png",
-      //       items: [
-      //         "Ejemplo",
-      //       ],
-      //     },
-      //     {
-      //       heading: "Nueva vista - Formulario paso 2",
-      //       text: "Asiento seleccionado. Teléfono celular",
-      //       image: "/musoc/solucion-formulario-paso-2.png",
-      //     },
-      //   ],
-      // },
+         {
+        title: "El guía",
+        blocks: [
+          {
+            text: "Lo noté como usuario: me tocó intentar seleccionar el mismo asiento varias veces desde el celular. Como desarrollador de sistemas para negocios, sé que cada paso confuso en una compra es un cliente que duda, se frustra o se va. Por eso lo tomé como ejercicio de rediseño.",
+         
+          },
+        ],
+      },
+    
 
         {
-        title: "Solución",
+        title: "El plan como solución",
         blocks: [
           {
             heading: "01 - Más grande, más fácil",
             image: "/musoc/solucion-seleccion-asientos.png",
             items: [
-              "Asientos más grandes, fáciles de tocar con el dedo en el celular.",
-              "Colores claros para identificar el estado de selección de cada bloque: gris para disponible, verde para seleccionado y rojo para no disponible, con una leyenda visible arriba.",
-              "Explicación simple de los colores por estado de selección",
-              "Contador de asientos seleccionados, para no tener que buscar en el mapa del bus.",
-              
+              "Asientos más grandes, cómodos de tocar con el dedo.",
+              "Colores claros por estado: gris = disponible, verde = seleccionado, rojo = no disponible.",
+              "Una leyenda visible arriba del mapa que explica cada color.",
+              "Un contador que confirma cuántos asientos seleccionaste, sin tener que revisar el mapa otra vez."
             ],
           },
           {
             heading: "02 - Fechas sin pensar",
             image: "/musoc/solucion-formulario-paso-2.png",
             items: [
-             
-              'Fecha en lenguaje natural, por ejemplo "Viernes 25 de septiembre, 2026", sin fechas pasadas habilitadas.',
-              "Un texto en el cual se muestre cuántos asientos se seleccionaron correctamente. Esto para evitar tener que entrar de nuevo al componente y revisar."
+              'Fecha en lenguaje natural: "Viernes 25 de septiembre, 2026".',
+              "Las fechas pasadas aparecen deshabilitadas, para que no puedas escoger un día que ya pasó."
             ],
           },
         ],
