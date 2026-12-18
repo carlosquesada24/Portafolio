@@ -39,6 +39,7 @@ export default function Home() {
                 className="hover:brightness-70 duration-300 mb-4 rounded-[12px] object-fill "
               />
               <h3 className={text.projectsCard.title}>{project.title}</h3>
+              <p className={text.projectsCard.description}>{project.description}</p>
             </Link>
           ))}
         </div>

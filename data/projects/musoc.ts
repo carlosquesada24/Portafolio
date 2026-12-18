@@ -2,44 +2,14 @@ import type { PortfolioProject } from "./types";
 
 const musoc: PortfolioProject = {
     id: 1,
-    title: "Compra de tiquetes en línea (rediseño)",
+    title: "Tocar, fallar, volver a tocar: cuando comprar un tiquete en línea cuesta más que ir a la ventanilla",
     client: "Musoc",
     description:
-      "Selección de asientos de bus clara y fácil (sobre todo desde el celular)",
+      "Simplificando la selección de asientos al comprar un tiquete de bus online (desde el celular). Sin tener que ir a comprarlo presencialmente",
     category: "Software web, rediseño",
     projectType: "Propuesta conceptual (proyecto personal)",
-    thumbnailURL: "/thumbnail-proyecto-3.png",
+    thumbnailURL: "/musoc/thumbnail-1.webp",
     slides: [
-      // {
-      //   title: "Antes",
-      //   blocks: [
-      //     {
-      //       text: "La compra de tiquetes en línea del sitio web de Musoc funciona (a veces), pero el paso de seleccionar los asientos es confuso y es propenso a errores. Acá algunos problemas y puntos de mejora:",
-      //       items: [
-      //         "Los bloques de los asientos son muy pequeños y cuesta seleccionarlos desde el celular.",
-      //         "No se distingue fácil qué asiento seleccionó el usuario y cuáles están ocupados.",
-      //         "Se pueden seleccionar más asientos que la cantidad de tiquetes indicada previamente.",
-      //         'Se pueden seleccionar asientos antes de elegir el horario y la fecha. Si luego ese asiento resulta ocupado, aparece como "seleccionado" y "ocupado" a la vez, y el error solo se detecta justo antes de pagar.',
-      //         "La fecha del viaje se muestra en formato mes/día/año (09/23/2026), poco natural en Costa Rica.",
-      //       ],
-      //     },
-      //     {
-      //       heading: "Vista selección de asientos",
-      //       text: "Smartphone",
-      //       image: "/musoc/antes-selector-de-asientos-smartphone.png",
-      //     },
-      //     {
-      //       heading: "Vista selección de asientos",
-      //       text: "PC laptop",
-      //       image: "/musoc/antes-selector-de-asientos-laptop.png",
-      //     },
-      //      {
-      //       heading: "Vista del segundo paso del formulario de compra",
-      //       text: "Smartphone",
-      //       image: "/musoc/antes-formulario-smartphone.png",
-      //     },
-      //   ],
-      // },
       {
         title: "Antes",
         blocks: [

@@ -2,13 +2,13 @@ import type { PortfolioProject } from "./types";
 
 const comprasInternacionales: PortfolioProject = {
     id: 3,
-    title: "Compras internacionales en un solo lugar",
+    title: "¿Y este producto de quién es?",
     client: "Pedro Medinila y sus socios",
     description:
       "Del chat al control de importaciones de máquinas estéticas asiáticas. Compras, pedidos y clientes desde el celular.",
     category: "Software web",
     projectType: "Proyecto en progreso · planificación inicial (pre-propuesta)",
-    thumbnailURL: "/thumbnail-proyecto-2.png",
+    thumbnailURL: "/chinese-purchases-platform/thumbnail-3.webp",
     slides: [
       {
         title: "Compras internacionales en un solo lugar",

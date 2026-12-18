@@ -2,13 +2,13 @@ import type { PortfolioProject } from "./types";
 
 const adiBaidambu: PortfolioProject = {
     id: 2,
-    title: "Gestión de finanzas - ADI Baidambú",
+    title: "Correr detrás de la plata y del bus",
     client: "ADI Baidambú",
     description:
       "App web de transparencia comunal: finanzas claras y ubicación del bus en tiempo real para los vecinos de Baidambú.",
     category: "Software web",
     projectType: "Propuesta conceptual (proyecto personal)",
-    thumbnailURL: "/thumbnail-proyecto-1.png",
+    thumbnailURL: "/adi-baidambu/thumbnail-2.webp",
     slides: [
       {
         title: "Una comunidad que quiere saber qué pasa con su dinero",
