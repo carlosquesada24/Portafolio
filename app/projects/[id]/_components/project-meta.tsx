@@ -19,17 +19,17 @@ export function ProjectMeta({ client, category, projectType }: ProjectMetaProps)
       <dl className="grid min-w-0 grid-cols-1 gap-7 sm:grid-cols-2 lg:grid-cols-3">
         {client && (
           <div className="min-w-0 text-center">
-            <dt className={`mb-2 ${text.label}`}>Cliente</dt>
-            <dd className={`break-words ${text.metaValue}`}>{client}</dd>
+            <dt className={` ${text.projectDetails.meta.metaLabel}`}>Cliente</dt>
+            <dd className={` ${text.projectDetails.meta.metaValue}`}>{client}</dd>
           </div>
         )}
         <div className="min-w-0 text-center">
-          <dt className={`mb-2 ${text.label}`}>Categoría</dt>
-          <dd className={`break-words ${text.metaValue}`}>{category}</dd>
+          <dt className={` ${text.projectDetails.meta.metaLabel}`}>Categoría</dt>
+          <dd className={` ${text.projectDetails.meta.metaValue}`}>{category}</dd>
         </div>
         <div className="min-w-0 text-center">
-          <dt className={`mb-2 ${text.label}`}>Tipo de proyecto</dt>
-          <dd className={`break-words ${text.metaValue}`}>{projectType}</dd>
+          <dt className={` ${text.projectDetails.meta.metaLabel}`}>Tipo de proyecto</dt>
+          <dd className={` ${text.projectDetails.meta.metaValue}`}>{projectType}</dd>
         </div>
       </dl>
     </section>

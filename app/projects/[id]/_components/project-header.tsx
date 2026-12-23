@@ -7,14 +7,14 @@ type ProjectHeaderProps = {
 
 export function ProjectHeader({ title, description }: ProjectHeaderProps) {
   return (
-    <header className="flex flex-col items-center gap-7 pb-20 pt-12 text-center sm:gap-9 sm:pb-28 sm:pt-20 lg:pb-36">
+    <header className="flex flex-col items-center gap-7 pt-12 text-center sm:gap-9 sm:pt-20 ">
       {/* <p className="text-xs font-semibold uppercase  text-[#6d6a60] sm:text-sm">
         {project.category}
       </p> */}
-      <h1 className={`mx-auto max-w-6xl break-words ${text.display}`}>
+      <h1 className={`${text.projectDetails.mainTitle}`}>
         {title}
       </h1>
-      <p className={text.lead}>{description}</p>
+      <p className={text.projectDetails.subtitle}>{description}</p>
     </header>
   );
 }

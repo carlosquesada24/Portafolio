@@ -14,7 +14,7 @@ export function ProjectSlide({ slide, index }: ProjectSlideProps) {
   return (
     <section
       aria-labelledby={`project-section-${index}`}
-      className="grid min-w-0 gap-8"
+      className="grid min-w-0 gap-8 " //w-[500px]
     >
       <div className="min-w-0 text-center">
         {slide.subtitle && (

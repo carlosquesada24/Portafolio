@@ -22,7 +22,7 @@ export function SlideBlock({ block, layout, slideTitle, type }: SlideBlockProps)
       <div className="grid flex-col-1 md:flex-col-1 gap-4">
         {block.items && block.items.length > 0 && (
           <ul
-            className={`mx-auto flex w-fit flex-col gap-3 pl-5 text-center marker:text-[#999485] ${text.body}`}
+            className={`mx-auto  flex w-fit flex-col gap-3 text-start marker:text-[#999485] ${text.body}`}
           >
             {block.items.map((item) => (
               <li className="break-words list-disc list-inside pl-1" key={item}>

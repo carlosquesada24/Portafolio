@@ -8,7 +8,7 @@ const comprasInternacionales: PortfolioProject = {
       "Del chat al control de importaciones de máquinas estéticas asiáticas. Compras, pedidos y clientes desde el celular.",
     category: "Software web",
     projectType: "Proyecto en progreso · planificación inicial (pre-propuesta)",
-    thumbnailURL: "/chinese-purchases-platform/thumbnail-3.webp",
+    thumbnailURL: "/chinese-purchases-platform/thumbnail-4.jpeg",
     slides: [
       {
         title: "Compras internacionales en un solo lugar",
@@ -31,12 +31,17 @@ const comprasInternacionales: PortfolioProject = {
         ],
       },
       {
-        title: "Los problemas u obstáculos",
-        subtitle: "Diagnóstico de la situación actual",
+        title: "El villano: la información dispersa",
+        subtitle: "Problema",
         blocks: [
-          // {
-          //   text: "Los datos necesarios para atender un pedido están distribuidos entre conversaciones, Notion, hojas de cálculo, comprobantes de pago y paneles de proveedores. Cuando un cliente consulta el avance, los socios deben reunir manualmente la información del producto, el pago y el envío.",
-          // },
+          {
+            text: "Los datos de cada pedido están repartidos entre WhatsApp, los chats de redes sociales, las notas del teléfono, un cuaderno, varios Excel, AliExpress y Amazon. Y cada socio lleva sus propias notas y sus propios archivos.",
+            items: [
+              "Problema externo. Las plataformas muestran qué se está comprando, pero no para quién. Para saber qué producto le pertenece a cada cliente hay que copiar la información de la plataforma, pegarla en un Excel y reordenarla a mano.",
+              "Problema interno. Siempre queda la duda de si la información está al día. Se pierde más tiempo revisando y corrigiendo datos que atendiendo clientes, y cada pedido nuevo suma otra cosa que vigilar.",
+              "Problema filosófico. Quien confía su compra a otra persona merece saber en qué va sin tener que preguntar dos veces."
+            ]
+          },
           {
             heading: "01 - Dificultad para seguir cada pedido",
             // text: "Una compra puede incluir productos de distintos clientes y órdenes de diferentes plataformas. Sin una vista común, cuesta identificar rápidamente quién pidió cada producto, en qué estado está y qué información puede compartirse con cada cliente.",
@@ -71,76 +76,124 @@ const comprasInternacionales: PortfolioProject = {
           // },
         ],
       },
+      //  {
+      //   title: "El guía",
+      //   subtitle: "Hallazgos de estudio de mercado",
+      //   blocks: [
+      //     {
+      //       text: "Compara Amazon y AliExpress para entender cómo resuelven la compra y el seguimiento.",
+      //     },
+      //     {
+      //       heading: "Debilidades y puntos débiles",
+      //       items: [
+      //         "No hay una funcionalidad de CRM simple de usar en ninguna de las dos plataformas.",
+      //         "Las interfaces visuales son funcionales, aunque muy complicadas de digerir, sobre todo para una persona que no es lo suficientemente ágil con la tecnología o que tal vez sí lo sea, pero esté constantemente trabajando.",
+      //         "En AliExpress y Temu, la confiabilidad del producto o del proveedor requiere revisión porque no hay confiabilidad en que todos los productos cumplan con los estándares que mencionan.",
+      //         "Se enfocan en la compra individual y no en coordinar una compra para varios clientes ni varias plataformas.",
+      //         "Ninguna de las 2 tiene una funcionalidad de portal de cliente para mostrar a cada uno solo el avance de su pedido", 
+      //       ],
+      //       // image: "/chinese-purchases-platform/Aliexpress - View orders - Awaiting delivery - Desktop.png"
+      //     },
+      //      {
+      //       heading: "Fortalezas y puntos fuertes",
+      //       items: [
+      //         "Ambas cuentan con una lógica de compra amplia",
+      //         "AliExpress presenta interfaces más intuitivas que Amazon, aunque sigue siendo limitadas.",
+      //       ],
+      //     },
+      //     {
+      //       image: "/chinese-purchases-platform/Aliexpress - View orders - Awaiting delivery - Desktop.png",
+      //     },
+      //     {
+      //       image: "/chinese-purchases-platform/Aliexpress - View orders Finished - Desktop.png",
+      //     },
+      //   ],
+      // },
+    
       {
-        title: "Lo aprendido al comparar plataformas de compras internacionales",
+        title: "El guía",
         subtitle: "Hallazgos de estudio de mercado",
         blocks: [
           {
-            text: "Compara Amazon y AliExpress para entender cómo resuelven la compra y el seguimiento.",
+            text: "Soy Carlos Quesada, desarrollador de sistemas de gestión a medida, y también tengo formación contable. Sé lo que es tener la información de un negocio regada en Excels, notas y plataformas que no se hablan entre sí. Ya he centralizado operaciones así, por ejemplo en Hotel Café Playa Negra, donde construí una aplicación web que reunió la información financiera del hotel.",
+            items: [
+              "Antes de proponer nada, estudié cómo Amazon y AliExpress resuelven la compra y el seguimiento:",
+            ],
           },
           {
-            heading: "Debilidades y puntos débiles",
-            items: [
-              "No hay una funcionalidad de CRM simple de usar en ninguna de las dos plataformas.",
-              "Las interfaces visuales son funcionales, aunque muy complicadas de digerir, sobre todo para una persona que no es lo suficientemente ágil con la tecnología o que tal vez sí lo sea, pero esté constantemente trabajando.",
-              "En AliExpress y Temu, la confiabilidad del producto o del proveedor requiere revisión porque no hay confiabilidad en que todos los productos cumplan con los estándares que mencionan.",
-              "Se enfocan en la compra individual y no en coordinar una compra para varios clientes ni varias plataformas.",
-              "Ninguna de las 2 tiene una funcionalidad de portal de cliente para mostrar a cada uno solo el avance de su pedido", 
-            ],
-            // image: "/chinese-purchases-platform/Aliexpress - View orders - Awaiting delivery - Desktop.png"
-          },
-           {
-            heading: "Fortalezas y puntos fuertes",
+            heading: "Lo que hacen bien: ",
             items: [
               "Ambas cuentan con una lógica de compra amplia",
               "AliExpress presenta interfaces más intuitivas que Amazon, aunque sigue siendo limitadas.",
-            ],
+            ]
           },
-          {
-            image: "/chinese-purchases-platform/Aliexpress - View orders - Awaiting delivery - Desktop.png",
-          },
-          {
-            image: "/chinese-purchases-platform/Aliexpress - View orders Finished - Desktop.png",
-          },
-        ],
-      },
-      {
-        title: "Una experiencia pensada para la operación real",
-        subtitle: "Oportunidades identificadas",
-        blocks: [
-          {
-             text: "El análisis apunta a simplificar y ofrecer claridad al centralizar y vincular la información de clientes, compras y productos.",
+         {
+            heading: "Lo que les falta:",
             items: [
-              "Ver el estado de todo en un solo lugar, desde el celular o desde la computadora (donde más se les facilite).",
-              "Que cada producto sepa a quién pertenece desde que se compra",
-              "Reducir el 'copiar y pegar' entre plataformas y Excel a un nivel mínimo y simple",   
-            ],
-          },
-         
+              "Ninguna tiene una forma sencilla de manejar clientes (un CRM).",
+              "Están pensadas para la compra individual, no para coordinar compras de varios clientes en varias plataformas.",
+              "Ninguna tiene un portal donde cada cliente vea solo el avance de su pedido.",
+              "Sus pantallas funcionan, pero cuestan, sobre todo para alguien que no es muy ágil con la tecnología o que está trabajando todo el día.",
+              "En AliExpress y Temu hay que verificar la confiabilidad del producto y del proveedor, porque no todos cumplen los estándares que anuncian."
+            ]
+          }
         ],
       },
+      // {
+      //   title: "Una experiencia pensada para la operación real",
+      //   subtitle: "Oportunidades identificadas",
+      //   blocks: [
+      //     {
+      //        text: "El análisis apunta a simplificar y ofrecer claridad al centralizar y vincular la información de clientes, compras y productos.",
+      //       items: [
+      //         "Ver el estado de todo en un solo lugar, desde el celular o desde la computadora (donde más se les facilite).",
+      //         "Que cada producto sepa a quién pertenece desde que se compra",
+      //         "Reducir el 'copiar y pegar' entre plataformas y Excel a un nivel mínimo y simple",   
+      //       ],
+      //     },
+         
+      //   ],
+      // },
       {
-        title: "Una plataforma interna, ampliable por etapas",
+        title: "El plan",
         subtitle: "Solución propuesta",
         blocks: [
           {
-            text: "Una aplicación web de gestión interna que reúna clientes, compras, subcompras y productos en una sola operación. Cada producto se relacionaría con su cliente y conservaría su propio seguimiento, incluso cuando la compra requiera órdenes de varias plataformas.",
+            text: "Una aplicación web de gestión interna que crece por etapas:",
             items: [
-              // "Diseñar primero para celular y mostrar solo los datos necesarios para reconocer cada compra.",
-              // "Agrupar las compras en vistas de lista o Kanban por cliente y estado, para ubicar rápidamente qué está pendiente y a quién corresponde.",
-              // "Registrar una compra general con subcompras por plataforma y asignar cada producto al cliente correspondiente.",
-              // "Dar seguimiento al estado de envío de cada producto, con su número de guía y fecha estimada de llegada, y facilitar la consulta de lo que tiene pendiente cada cliente.",
-              // "Explorar una vista de cliente con una línea de tiempo simple y solo la información autorizada para compartir.",
-              "Una pantalla de gestión para todas las compras. Que se puedan ver como una lista o en formato Kanban y revisar el detalle de cada compra en específico al clickear la tarjeta.",
-              "Categorizar las compras por 'Estados de compra y de envío' por producto para distinguir la evolución de cada parte del pedido. Por producto especifico y en general por compra.",
-              "Una experiencia enfocada primero para usar en celular de pantallas pequeñas, con un máximo de seis datos clave por tarjeta.",
-              "Como etapa posterior, un portal para que cada cliente vea el estado de su compra de una forma simple.",
+            
+              "Centralizar. Clientes, compras, subcompras y productos en un solo lugar, accesible desde el celular o la computadora.",
+              "Vincular. Cada producto queda ligado a su cliente desde el momento de la compra, aunque el pedido se arme con órdenes de varias plataformas.",
+              "Dar seguimiento. Cada producto y cada compra tiene su estado de compra y de envío, y todo se ve en una sola pantalla, como lista o como tablero Kanban. Al tocar una tarjeta se abre el detalle.",
+              "Abrirle la puerta al cliente (etapa posterior). Un portal sencillo donde cada cliente ve el estado de su compra.",
+              "Pensado para el celular: pantallas pequeñas y como máximo seis datos clave por tarjeta."
             ],
           },
         ],
       },
+      
+      // {
+      //   title: "Una plataforma interna, ampliable por etapas",
+      //   subtitle: "Solución propuesta",
+      //   blocks: [
+      //     {
+      //       text: "Una aplicación web de gestión interna que reúna clientes, compras, subcompras y productos en una sola operación. Cada producto se relacionaría con su cliente y conservaría su propio seguimiento, incluso cuando la compra requiera órdenes de varias plataformas.",
+      //       items: [
+      //         // "Diseñar primero para celular y mostrar solo los datos necesarios para reconocer cada compra.",
+      //         // "Agrupar las compras en vistas de lista o Kanban por cliente y estado, para ubicar rápidamente qué está pendiente y a quién corresponde.",
+      //         // "Registrar una compra general con subcompras por plataforma y asignar cada producto al cliente correspondiente.",
+      //         // "Dar seguimiento al estado de envío de cada producto, con su número de guía y fecha estimada de llegada, y facilitar la consulta de lo que tiene pendiente cada cliente.",
+      //         // "Explorar una vista de cliente con una línea de tiempo simple y solo la información autorizada para compartir.",
+      //         "Una pantalla de gestión para todas las compras. Que se puedan ver como una lista o en formato Kanban y revisar el detalle de cada compra en específico al clickear la tarjeta.",
+      //         "Categorizar las compras por 'Estados de compra y de envío' por producto para distinguir la evolución de cada parte del pedido. Por producto especifico y en general por compra.",
+      //         "Una experiencia enfocada primero para usar en celular de pantallas pequeñas, con un máximo de seis datos clave por tarjeta.",
+      //         "Como etapa posterior, un portal para que cada cliente vea el estado de su compra de una forma simple.",
+      //       ],
+      //     },
+      //   ],
+      // },
       {
-        title: "Ejemplo de proceso 01 - ¿Cómo se crea una compra de varios productos para una sola plataforma?",
+        title: "Así se ve en la práctica: Crear una compra de varios productos en una sola plataforma",
         subtitle: "Usuario interno - Desde el celular",
         type: "flow",
         blocks: [

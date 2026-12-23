@@ -50,7 +50,7 @@ async function ProjectDetailContent({ params }: ProjectDetailPageProps) {
 
   return (
     <main className="min-h-screen overflow-hidden text-pretty">
-      <div className="mx-auto w-full max-w-7xl px-6 pb-24 sm:px-10 lg:px-16">
+      <div className="mx-auto w-full max-w-7xl pb-24 sm:px-10 lg:px-16">
         <Link
           className="inline-flex py-5 text-sm font-semibold underline decoration-[#858174] underline-offset-4 transition-colors hover:text-[#777365] focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#777365] motion-reduce:transition-none sm:py-7"
           href="/"
@@ -71,7 +71,7 @@ async function ProjectDetailContent({ params }: ProjectDetailPageProps) {
           />
 
           {project.slides.length > 0 ? (
-            <div className="flex flex-col gap-24 pt-20 w-full sm:gap-32 sm:pt-28">
+            <div className="flex flex-col items-center gap-24 pt-20 w-full sm:gap-32">
               {project.slides.map((section, index) => (
                 <ProjectSlide
                   key={`${section.title}-${index}`}

@@ -6,21 +6,25 @@ import Link from "next/link";
 export default function Home() {
   return (
     <div className="flex flex-col gap-24">
-      <section className="flex items-center justify-center flex-col text-center" style={{ height: "80vh" }}>
+      <section className={text.mainBanner.banner} style={{ height: "50vh" }}>
         <h1 className={text.mainBanner.bannerTitle}>
-          De caos a claridad en su negocio
+          Más ganancia en su negocio
+          
         </h1>
         <h2 className={text.mainBanner.bannerSubtitle}>
-          Al reemplazar su Excel complicado por un software simple
+         Tomando mejores decisiones basadas en datos claros y REALES
+          
         </h2>
         <p className="mb-8">
-          Sin fórmulas, sin aprender a programar, sin dolores de cabeza
+          
+          Al reemplazar su Excel complicado por un software simple de entender y de usar
         </p>
-        <p className="mb-8">Carlos Quesada</p>
+        <p className="mb-8">Sin gestionar fórmulas complejas en hojas de cálculo, sin aprender a programar, sin dolores de cabeza</p>
+        <p className="mb-8">Le comparto estos casos de estudio</p>
       </section>
 
       <section className="flex items-center justify-center flex-col text-center">
-        <h2 className="text-[48px] font-bold mb-8 leading-none">
+        <h2 className={text.sections.title}>
           Casos de estudio
         </h2>
         <div className="grid grid-cols-1 gap-12 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-4">
@@ -46,7 +50,7 @@ export default function Home() {
       </section>
 
       <section className="flex items-center justify-center flex-col gap-4" style={{ height: "50vh" }}>
-        <h2 className="text-[48px] font-bold">Contacto</h2>
+        <h2 className={text.sections.title}>Contacto</h2>
         <p>
           Correo:{" "}
           <a href="mailto:carlos.quesada.jobs@gmail.com">
