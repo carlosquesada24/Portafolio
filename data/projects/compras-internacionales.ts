@@ -5,7 +5,7 @@ const comprasInternacionales: PortfolioProject = {
     title: "¿Y este producto de quién es?",
     client: "Pedro Medinila y sus socios",
     description:
-      "De multiples lugares al control. Compra de máquinas estéticas para spa's. Compras, catálogo, costos y clientes desde el celular",
+      "De multiples lugares al control centralizado. Compra de máquinas estéticas para spa's. Compras, catálogo, costos y clientes desde el celular",
     category: "Software web",
     projectType: "Proyecto en progreso · planificación inicial (pre-propuesta)",
     thumbnailURL: "/chinese-purchases-platform/thumbnail-4.jpeg",

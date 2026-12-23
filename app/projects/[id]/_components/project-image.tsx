@@ -13,7 +13,7 @@ type ProjectImageProps = {
 export default function ProjectImage({ alt, src, type }: ProjectImageProps) {
   const [hasError, setHasError] = useState(false);
   const isFlow = type === "flow";
-  const borderRadius = isFlow ? "" : "rounded-[30px]";
+  const borderRadius = !isFlow && "rounded-[30px]";
 
   return (
     <img

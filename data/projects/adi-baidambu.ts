@@ -1,188 +1,178 @@
 import type { PortfolioProject } from "./types";
 
 const adiBaidambu: PortfolioProject = {
-    id: 2,
-    title: "Correr detrás de la plata y del bus",
-    client: "ADI Baidambú",
-    description: "Finanzas simples, centralizadas, claras y ubicación del bus en tiempo real con una app web",
-    category: "Software web",
-    projectType: "Propuesta conceptual (proyecto personal)",
-    thumbnailURL: "/adi-baidambu/thumbnail-6.jpeg",
-    slides: [
-      {
-        title: "Una comunidad que quiere saber qué pasa con su dinero",
-        subtitle: "ADI Baidambú",
-        blocks: [
-          {
-            heading: "Junta directiva de la ADI",
-            items: [
-              "Aumentar la confianza frente al pueblo al comunicar la información sobre las finanzas y los proyectos de forma clara y transparente",
-              "Ordenar la información de las mismas áreas al simplificar y sistematizar para que no sea doloroso la gestión y poder tomar mejores decisiones",
-            ],
-            image: "/adi-baidambu/caos vs orden en finanzas.svg",
-          },
-          {
-            heading: "Los vecinos de Baidambú",
-            items: [
-              "Facilitar la toma del bus para evitar llegar tarde o alistarse en carreras al tener claridad consultando desde el celular por dónde va el bus y cuándo llega.",
-              "Tener claridad en qué se destina el dinero de la comunidad.",
-            ],
-            image: "/adi-baidambu/llegar-tarde-al-bus.png",
-          },
-        ],
-      },
+  id: 2,
+  title: "Correr detrás de la plata y del bus",
+  client: "ADI Baidambú",
+  description: "Finanzas simples, claras y tomar a tiempo el bus con una app",
+  category: "Software web",
+  projectType: "Propuesta conceptual (proyecto personal)",
+  thumbnailURL: "/adi-baidambu/thumbnail-6.jpeg",
+  slides: [
+    {
+      title: "Los problemas",
+      subtitle: "Miembros de la junta",
+      
+      blocks: [
         {
-        title: "El problema",
-        subtitle: "ADI Baidambú",
-        blocks: [
-          {
-            
-            items: [
-              "Lo que pasa: la ADI usa una herramienta que sirve para registrar datos, no para entenderlos. Cada movimiento queda como un título, un monto y un tipo. No dice a qué proyecto pertenece, en qué categoría cae, quién lo cargó ni cuándo. Además, solo se puede revisar desde una computadora y los gráficos muestran ingresos y egresos por separado, y solo de los últimos 30 días. El bus, por su parte, no aparece en ningún lado. No hay mapa ni GPS, y ni siquiera un mensaje que avise cuándo llega a la parada inicial o cuándo sale.",
-              'Cómo se siente: la junta trabaja, pero no logra demostrarlo. En una reunión, cuando alguien pregunta "¿y esa plata en qué se fue?", no hay forma rápida de responder desde el teléfono. Los vecinos se quedan con la duda y, mientras tanto, siguen esperando en la parada sin saber si el bus ya pasó.',
-              'Por qué no debería ser así: el dinero de una comunidad es de todos, así que cualquier vecino debería poder ver en qué se usa sin pedir favores ni esperar a la próxima asamblea.'
-            ],
-           
-          },
-        ],
-      },
-       {
-        title: "El guia",
-        subtitle: "ADI Baidambú",
-        blocks: [
-          {
-            
-            items: [
-              "Las apps del mercado para asociaciones resuelven lo básico, pero se quedan cortas cuando se trata de entender el negocio. Ahí entra mi perfil: soy desarrollador de software con formación técnica en contabilidad, y ya he construido sistemas que centralizan las finanzas de un negocio para que los dueños tomen decisiones con información clara.",
-              "No me interesa hacer otra planilla bonita. Lo que busco es que la información sirva para algo."
-            ],
-           
-          },
-        ],
-      },
-      // {
-      //   title: "Las apps del mercado no resuelven los problemas fácilmente",
-      //   subtitle: "Adi CR",
-      //   blocks: [
-      //     {
-      //       heading: "Fortalezas",
-      //       items: [
-      //         "Ya tiene ciertas funcionalidades hechas aunque demasiado básicas",
-      //         "Posee gráficos para ver la evolución de los ingresos y egresos (por separado) por período de 30 días solamente",
-      //         "Está enfocados para ver cierta información lo más absurdamente posible",
-      //       ],
-      //     },
-      //     {
-      //       heading: "Debilidades",
-      //       items: [
-      //         "Queda corta la información que se muestra porque es muy básica y limitada, por ejemplo: categoría de transacción, a qué proyecto o meta está destinado, quién y cuándo lo cargó.",
-      //         "Pensado para registrar datos y no para entender a mejor profundidad el negocio.",
-      //         "La interfaz de usuario es accesible desde la computadora, no desde el celular",
-      //         "No tiene la funcionalidad del bus, ni por mapa/GPS en tiempo real ni por mensajes de texto simples para saber cuándo llega el bus a la parada inicial y cuando parte.",
-      //       ],
-      //       image: "/adi-baidambu/Mockup desktop ADI CR.png",
-      //     },
-      //     {
-      //       heading: "Puntos de mejora",
-      //       items: [
-      //         "Detallar más la información de las transacciones, que no sea un simple título, monto y tipo de transacción. Sino que se puedan asociar los proyectos o que tal vez se pueda ver incluso quién fue el que cargó la transacción, dónde fue, etcétera",
-      //         "Será una interfaz visual accesible para ingresar desde el celular y no tener que verlo solo desde la computadora y poder consultar la información fácilmente desde una reunión presencialmente, además de más bonita",
-      //         "Agregar más gráficos como: evolución de rentabilidad (ingresos menos egresos), Agregar más períodos como: 1 mes, 3 meses, 6 meses, 1 año, 2 años, 5 años y todo el tiempo.",
-      //         "Agregar más filtros como: por título, por proyecto, por categoría, por tipo de transacción y por usuario que cargó la transacción.",
-      //         "Agregar una paginación para evitar cargar todas las transacciones de un solo golpe."
-      //       ],
-      //     },
-      //   ],
-      // },
-      {
-        title: "El plan: ¿Qué incluye la primera versión del software como solución",
-        subtitle: "Empezar por lo esencial",
-        blocks: [
-          {
-            heading: "Incluye",
-            items: [
-              "Finanzas simples: registro de ingresos y egresos, con filtros por fecha, tipo y monto.",
-              "Detalle de cada movimiento: más allá de lo básico para poder ver la evolución y tener más control de quién hizo qué",
-              "Ubicación del bus por GPS: tanto ubicación en tiempo real y un mapa para poder visualizar",
-              "Diseño adaptable: funciona en teléfono y en computadora.",
-            ],
-          },
-          {
-            heading: "No incluye (por ahora)",
-            items: [
-              "Extracción de montos automática: con base en la carga de facturas",
-              "Gestión de proyectos: con sus tareas relacionadas y porcentaje de progreso",
-              "Carga de comprobantes: como documentos",
-              "Gráficos y reportes: de la situación actual como de la evolución en el tiempo",
-            ],
-          },
-        ],
-      },
-      {
-        title: "Registrar un movimiento: 4 pasos, menos de un minuto",
-        subtitle: "Así de fácil es usarla",
-        type: "flow",
-        blocks: [
-          {
-            heading: "Paso 1",
-            text: "Clickear el botón “Agregar” debajo de “Todos los movimientos”",
-            image: "/adi-baidambu/registrar-paso-1.png",
-          },
-          {
-            heading: "Paso 2",
-            text: "Ingresar los datos principales",
-            image: "/adi-baidambu/registrar-paso-2.png",
-          },
-          {
-            heading: "Paso 3",
-            text: "Ingresar los datos detalles",
-            image: "/adi-baidambu/registrar-paso-3.png",
-          },
-          {
-            heading: "Paso 4",
-            text: "Ingresar los datos de trazabilidad (no son obligatorios llenarlos de una vez)",
-            image: "/adi-baidambu/registrar-paso-4.png",
-          },
-          {
-            heading: "Listo",
-            text: "La nueva transacción aparece y los montos fueron actualizados",
-            image: "/adi-baidambu/registrar-listo.png",
-          },
-        ],
-      },
-      {
-        title: "Eliminar un movimiento: 4 pasos, menos de un minuto",
-        // subtitle: "Son 4 pasos y se realizan en menos de un minuto",
-        type: "flow",
-        blocks: [
-          {
-            heading: "Paso 1",
-            text: "Clickear la tarjeta de la transacción a eliminar",
-            image: "/adi-baidambu/eliminar-paso-1.png",
-          },
-          {
-            heading: "Paso 2",
-            text: "Clickear el botón rojo “Eliminar” de abajo",
-            image: "/adi-baidambu/eliminar-paso-2.png",
-          },
-          {
-            heading: "Paso 3",
-            text: "Clickear el botón rojo para confirmar de abajo",
-            image: "/adi-baidambu/eliminar-paso-3.png",
-          },
-          {
-            heading: "Paso 4",
-            text: "Esperar un segundo la redirección automática",
-            image: "/adi-baidambu/eliminar-paso-4.png",
-          },
-          {
-            heading: "Listo",
-            text: "La tarjeta no aparece y los montos fueron actualizados",
-            image: "/adi-baidambu/eliminar-listo.png",
-          },
-        ],
-      },
-    ],
-  };
+          text: "Los miembros de la junta les cuesta tener claridad en los números financieros porque están desordenados entre el mar de información en múltiples lugares:  facturas físicas, en correo, descargadas en la computadora, descargadas en el celular, las perdidas, las dañadas; archivo de Excel, notas de cuaderno, mensajes del chat del grupo de WhatsApp. Eso lo juega en contra porque:",
+          items: [
+            "Primero, es más difícil tomar decisiones, darle luz verde o apagar proyectos prometedores porque falta o hay exceso de presupuesto financiero (hasta que chocan con pared).",
+            "Segundo, cuesta obtener más financiación con entidades bancarias, ciudadanos y proyectos de ley porque no transmiten confianza ya que no proyectan las finanzas transparentes y accesibles para los demás.",
+            "Tercero, no poder destinar suficiente tiempo en familia por tener que trabajar después de la jornada laboral en buscar facturas, escribirlos en un cuaderno y un Excel, verificar y analizar por qué no cuadran los números.",
+          ],
+          image: "/adi-baidambu/caos vs orden en finanzas.svg"
+        },
+      ],
+    },
+    {
+      title: "Los problemas",
+      subtitle: "Ciudadanos del barrio",
+      blocks: [
+        {
+          text: "Es pan de cada día que el bus pase a una hora distinta a la que debería, entre 10 minutos antes o después. Lo que provoca el tener que alistarse en carreras o el perder el bus y tener que tomar otro 30 minutos, 1 hora o hasta 2 horas después ",
+          items: [
+            "La empresa del bus no actualiza los horarios de los buses, sobre todo porque en estos casos, son detalles muy pequeños e imposibles de controlar como: si hay o no hay presa, si el chofer del bus duró un poco más yendo al baño o almorzando…",
+            "Es frustrante el tener que alistarse en carreras, perder el bus y atrasarse 1-2 horas o más para ir a hacer mandados, una cita en el hospital (que son difíciles de obtener una), etc",
+            "¿Por qué aguantar un pésimo servicio al cliente, incluso si el ciudadano paga sus impuestos? ",
+          ],
+          image: "/adi-baidambu/llegar-tarde-al-bus.png"
+        },
+      ],
+    },
+    {
+      title: "El guia",
+      subtitle: "ADI Baidambú",
+      blocks: [
+        {
+          text: "Ni las apps de finanzas del mercado ni las enfocadas para asociaciones resuelven lo básico, pero se quedan cortas cuando se trata de englobar y vincular las áreas de: finanzas, proyectos y reportes por períodos. Ahí entra mi perfil ya que soy desarrollador de software con formación técnica en contabilidad",
+        },
+      ],
+    },
+    // {
+    //   title: "Las apps del mercado no resuelven los problemas fácilmente",
+    //   subtitle: "Adi CR",
+    //   blocks: [
+    //     {
+    //       heading: "Fortalezas",
+    //       items: [
+    //         "Ya tiene ciertas funcionalidades hechas aunque demasiado básicas",
+    //         "Posee gráficos para ver la evolución de los ingresos y egresos (por separado) por período de 30 días solamente",
+    //         "Está enfocados para ver cierta información lo más absurdamente posible",
+    //       ],
+    //     },
+    //     {
+    //       heading: "Debilidades",
+    //       items: [
+    //         "Queda corta la información que se muestra porque es muy básica y limitada, por ejemplo: categoría de transacción, a qué proyecto o meta está destinado, quién y cuándo lo cargó.",
+    //         "Pensado para registrar datos y no para entender a mejor profundidad el negocio.",
+    //         "La interfaz de usuario es accesible desde la computadora, no desde el celular",
+    //         "No tiene la funcionalidad del bus, ni por mapa/GPS en tiempo real ni por mensajes de texto simples para saber cuándo llega el bus a la parada inicial y cuando parte.",
+    //       ],
+    //       image: "/adi-baidambu/Mockup desktop ADI CR.png",
+    //     },
+    //     {
+    //       heading: "Puntos de mejora",
+    //       items: [
+    //         "Detallar más la información de las transacciones, que no sea un simple título, monto y tipo de transacción. Sino que se puedan asociar los proyectos o que tal vez se pueda ver incluso quién fue el que cargó la transacción, dónde fue, etcétera",
+    //         "Será una interfaz visual accesible para ingresar desde el celular y no tener que verlo solo desde la computadora y poder consultar la información fácilmente desde una reunión presencialmente, además de más bonita",
+    //         "Agregar más gráficos como: evolución de rentabilidad (ingresos menos egresos), Agregar más períodos como: 1 mes, 3 meses, 6 meses, 1 año, 2 años, 5 años y todo el tiempo.",
+    //         "Agregar más filtros como: por título, por proyecto, por categoría, por tipo de transacción y por usuario que cargó la transacción.",
+    //         "Agregar una paginación para evitar cargar todas las transacciones de un solo golpe."
+    //       ],
+    //     },
+    //   ],
+    // },
+    {
+      title:
+        "El plan: ¿Qué incluye la primera versión del software como solución?",
+      subtitle: "Empezar por lo esencial",
+      blocks: [
+        {
+          heading: "Incluye",
+          items: [
+            "Finanzas simples: Registro de ingresos y egresos, con filtros por fecha, tipo y monto.",
+            "Detalle de cada movimiento: Más allá del básico (titulo, monto y categoría). Esto para poder ver la evolución y tener más control de quién hizo qué",
+            "Ubicación del bus por GPS: tanto ubicación en tiempo real y un mapa para poder visualizar",
+            "Diseño adaptable: funciona en teléfono y en computadora.",
+          ],
+        },
+        {
+          heading: "No incluye (por ahora)",
+          items: [
+            "Extracción de montos automática: con base en la carga de facturas",
+            "Gestión de proyectos: con sus tareas relacionadas y porcentaje de progreso",
+            "Carga de comprobantes: como documentos",
+            "Gráficos y reportes: de la situación actual como de la evolución en el tiempo",
+          ],
+        },
+      ],
+    },
+    {
+      title: "Registrar un movimiento: 4 pasos, menos de un minuto",
+      subtitle: "Así de fácil es usarla",
+      type: "flow",
+      blocks: [
+        {
+          heading: "Paso 1",
+          text: "Clickear el botón “Agregar” debajo de “Todos los movimientos”",
+          image: "/adi-baidambu/registrar-paso-1.png",
+        },
+        {
+          heading: "Paso 2",
+          text: "Ingresar los datos principales",
+          image: "/adi-baidambu/registrar-paso-2.png",
+        },
+        {
+          heading: "Paso 3",
+          text: "Ingresar los datos detalles",
+          image: "/adi-baidambu/registrar-paso-3.png",
+        },
+        {
+          heading: "Paso 4",
+          text: "Ingresar los datos de trazabilidad (no son obligatorios llenarlos de una vez)",
+          image: "/adi-baidambu/registrar-paso-4.png",
+        },
+        {
+          heading: "Listo",
+          text: "La nueva transacción aparece y los montos fueron actualizados",
+          image: "/adi-baidambu/registrar-listo.png",
+        },
+      ],
+    },
+    {
+      title: "Eliminar un movimiento: 4 pasos, menos de un minuto",
+      // subtitle: "Son 4 pasos y se realizan en menos de un minuto",
+      type: "flow",
+      blocks: [
+        {
+          heading: "Paso 1",
+          text: "Clickear la tarjeta de la transacción a eliminar",
+          image: "/adi-baidambu/eliminar-paso-1.png",
+        },
+        {
+          heading: "Paso 2",
+          text: "Clickear el botón rojo “Eliminar” de abajo",
+          image: "/adi-baidambu/eliminar-paso-2.png",
+        },
+        {
+          heading: "Paso 3",
+          text: "Clickear el botón rojo para confirmar de abajo",
+          image: "/adi-baidambu/eliminar-paso-3.png",
+        },
+        {
+          heading: "Paso 4",
+          text: "Esperar un segundo la redirección automática",
+          image: "/adi-baidambu/eliminar-paso-4.png",
+        },
+        {
+          heading: "Listo",
+          text: "La tarjeta no aparece y los montos fueron actualizados",
+          image: "/adi-baidambu/eliminar-listo.png",
+        },
+      ],
+    },
+  ],
+};
 
 export default adiBaidambu;
