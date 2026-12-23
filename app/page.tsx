@@ -15,7 +15,7 @@ export default function Home() {
          Tomando mejores decisiones basadas en datos claros y REALES
           
         </h2>
-        <p className="mb-8">
+        <p className="mb-8 text-[24px]">
           
           Al reemplazar su Excel complicado por un software simple de entender y de usar
         </p>
@@ -24,7 +24,7 @@ export default function Home() {
       </section>
 
       <section className="flex items-center justify-center flex-col text-center">
-        <h2 className={text.sections.title}>
+        <h2 className={`${text.sections.title} mb-8`}>
           Casos de estudio
         </h2>
         <div className="grid grid-cols-1 gap-12 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-2">
@@ -49,7 +49,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="flex items-center justify-center flex-col gap-4" style={{ height: "50vh" }}>
+      <section className="flex items-center justify-center flex-col gap-4 pb-8">
         <h2 className={text.sections.title}>Contacto</h2>
         <p>
           Correo:{" "}

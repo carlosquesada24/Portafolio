@@ -11,7 +11,7 @@ export function ProjectNav({ previousProject, nextProject }: ProjectNavProps) {
   return (
     <nav
       aria-label="Navegación entre casos de estudio"
-      className="mt-20 flex min-h-24 items-center justify-between gap-6 border-t border-[#c9c5b8] pt-8 sm:mt-28"
+      className="mt-20 flex min-h-24 items-center justify-between gap-6 pt-8 sm:mt-28"
     >
       {previousProject ? (
         <Link

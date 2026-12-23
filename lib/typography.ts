@@ -2,10 +2,10 @@ export const text = {
   mainBanner: {
     banner: "flex items-center justify-center flex-col text-center pt-8",
     bannerTitle:"break-words text-[56px] font-bold leading-[0.94] tracking-tight mb-8",
-    bannerSubtitle:"text-[34px] font-bold leading-[1.2] tracking-tight mb-8",
+    bannerSubtitle:"text-[34px] leading-[1.2] tracking-tight mb-8",
   },
   sections: {
-    title: "text-[30px] font-bold mb-8 leading-none"
+    title: "text-[30px] font-bold leading-none"
   },
   projectsCard: {
     title: "text-[18px] font-bold mb-2 text-start",
