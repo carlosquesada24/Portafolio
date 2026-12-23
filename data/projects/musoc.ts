@@ -2,10 +2,10 @@ import type { PortfolioProject } from "./types";
 
 const musoc: PortfolioProject = {
     id: 1,
-    title: "Tocar, fallar, volver a tocar: cuando comprar un tiquete en línea cuesta más que ir a la ventanilla",
+    title: "5 clicks y no es suficiente - Cuando comprar en línea cuesta más que ir a la ventanilla",
     client: "Musoc",
-    description:
-      "Simplificando la selección de asientos al comprar un tiquete de bus online desde el celular (sin tener que comprarlo presencialmente)",
+       description:
+      "Eliminando la frustración al seleccionar asientos en la compra de un tiquete de bus online desde el celular (sin tener que comprarlo presencialmente)",
     category: "Software web, rediseño",
     projectType: "Propuesta conceptual (proyecto personal)",
     thumbnailURL: "/musoc/thumbnail-1.webp",
@@ -14,13 +14,11 @@ const musoc: PortfolioProject = {
         title: "El problema",
         blocks: [
           {
-            // text: "La compra de tiquetes en línea del sitio web de Musoc funciona (a veces), pero el paso de seleccionar los asientos es confuso y es propenso a errores. Acá algunos problemas y puntos de mejora:",
             items: [
-              "Externo: en el sitio de Musoc, el paso de escoger asientos es confuso. Los bloques son tan pequeños que muchas veces el primer toque no los selecciona, y cuesta distinguir cuál asiento escogiste y cuáles están ocupados. La fecha aparece como 09/23/2026 (mes/día/año), un formato poco natural en Costa Rica.",
-              "Interno: te deja con la duda y es frustrante. Tocás varias veces sin saber si funcionó, revisás de nuevo el mapa del bus y no terminás de confiar en que escogiste bien el asiento o la fecha. Una compra de 2 minutos se convierte en estrés.",
-              "Filosófico: comprar un tiquete debería ser lo más fácil del viaje y del día. Nadie debería sentirse torpe por no poder usar un formulario ni resolver el problema de seleccionar o de comprar el tiquete cuando ya deporsí en su día a día podría destinar esos recursos escasoz a resolver los problemas de su vida o negocio o trabajo.",
-              // 'Se pueden seleccionar asientos antes de elegir el horario y la fecha. Si luego ese asiento resulta ocupado, aparece como "seleccionado" y "ocupado" a la vez, y el error solo se detecta justo antes de pagar.',
-              // "La fecha del viaje se muestra en formato mes/día/año (09/23/2026), poco natural en Costa Rica.",
+              "En la web de Musoc, el seleccionar los asientos a comprar es frustrante por 3 razones. Primero, los bloques son tan pequeños que muchas veces hay que tocarlos 3 veces o más con cierta fuerza y precisión para que se 'seleccionen' (hay que usar el dedo como un sniper). Segundo, cuesta distinguir cuál asiento escogiste y cuáles están ocupados porque la señalización no es suficientemente clara como para saber de un vistazo. Tercero, la fecha aparece como '09/23/2026' como: mes/día/año, un formato que fuerza más a gastar energía al pensar.",
+              
+                "Provoca frustración, tirar la toalla al intentarlo en línea; menospreciar el tiempo de las personas y tener que ir a comprarlo en el local presencial. Aumentando los costos para ambas partes, por un lado los clientes que se llevan la amarga experiencia, no recomiendan el lugar; por el otro lado el negocio aumentan los costos del marketing, las ventas, operativo. Sin contar que es muy probable que la gestión de la información interna sea igual o más compleja",
+              "¿Para qué gastar energía mental en resolver un problema insignificante en vez de reservarlo para los realmente importantes? Problemas de su propio trabajo, negocio y vida",
             ],
           },
         ],
@@ -37,21 +35,8 @@ const musoc: PortfolioProject = {
               "No se distingue fácil qué asiento seleccionó el usuario y cuáles están ocupados.",
             ],
           },
-
-          // {
-          //   heading: "02 - Error lógico",
-          //   // text: "Asiento “9” seleccionado. Teléfono celular",
-          //   image: "/musoc/solucion-seleccion-asientos.png",
-          //   items: [
-          //     "Se puede seleccionar el asiento antes de seleccionar el día y la hora.",
-          //     "Esto puede llevar a confusiones y errores en la selección.",
-          //     "Esto puede ser un problema porque Lorem. devoluciones: que la persona llegue y resulta que se tiene que devolver, comprar otro tiquete, etcétera. Incluso la propia persona que trabaja en los tiquetes tiene que trabajar extra. ",
-          //   ],
-          // },
-
           {
             heading: "02 - Fechas no tan fáciles de entender",
-            // text: "Asiento “9” seleccionado. Teléfono celular",
             image: "/musoc/antes-formulario-smartphone.png",
             items: [
               "La fecha del viaje se muestra en formato mes/día/año (09/23/2026), poco natural en Costa Rica.",
@@ -64,7 +49,7 @@ const musoc: PortfolioProject = {
         title: "El guía",
         blocks: [
           {
-            text: "Lo noté como usuario: me tocó intentar seleccionar el mismo asiento varias veces desde el celular. Como desarrollador de sistemas para negocios, sé que cada paso confuso en una compra es un cliente que duda, se frustra o se va. Por eso lo tomé como ejercicio de rediseño.",
+            text: "Lo noté como usuario cuando tenía que comprar el tiquete para ir a San José 2 días antes de mi vuelo a Estados Unidos, o sea iba con prisa. Como desarrollador de software, sé que cada paso confuso en una compra es un cliente que duda, se frustra o se va. Por eso lo tomé como ejercicio de rediseño",
          
           },
         ],
