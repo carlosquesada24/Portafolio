@@ -9,13 +9,13 @@ export const text = {
   },
   projectsCard: {
     title: "text-[18px] font-bold mb-2 ",
-    description: "text-[14px] text-[#55534c]"
+    description: "text-[14px] text-[#55534c] dark:text-[#c7c7c7]",
   },
   projectDetails: {
-    mainTitle: "mx-auto max-w-6xl break-words text-[44px] w-full text-pretty font-bold leading-[0.94] tracking-[-0.065em]",
-    subtitle: "text-[20px] font-normal leading-[1.4] tracking-tight",
+    mainTitle: "mx-auto max-w-6xl break-words text-[40px] w-full text-pretty font-bold leading-[0.94] tracking-[-0.065em]",
+    subtitle: "text-[16px] font-normal leading-[1.4] tracking-tight",
     meta: {
-        metaLabel: "mb-2 text-[14px] font-semibold uppercase text-[#777365]",
+        metaLabel: "mb-2 text-[14px] font-semibold uppercase text-[#777365] dark:text-[#c7c7c7]",
         metaValue: "text-[14px] break-words",
     },
   }, // text-[clamp(3.5rem,11vw,8.5rem)]
@@ -24,7 +24,7 @@ export const text = {
     "text-xs sm:text-sm font-semibold uppercase text-[#858585] dark:text-[#b5b5b5]",
   h2: "w-full text-3xl sm:text-4xl lg:text-5xl font-semibold leading-tight tracking-[-0.04em]",
   h3: "w-full text-xl sm:text-2xl font-semibold tracking-tight",
-  body: "w-full text-base sm:text-base leading-relaxed", // ete
+  body: "text-[16px] w-full text-base sm:text-base leading-relaxed", // ete
   small: "text-sm leading-relaxed text-[#55534c]",
   
   
