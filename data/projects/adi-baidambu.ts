@@ -4,8 +4,7 @@ const adiBaidambu: PortfolioProject = {
     id: 2,
     title: "Correr detrás de la plata y del bus",
     client: "ADI Baidambú",
-    description:
-      "App web de transparencia comunal: finanzas claras y ubicación del bus en tiempo real para los vecinos de Baidambú.",
+    description: "Finanzas simples, centralizadas, claras y ubicación del bus en tiempo real con una app web",
     category: "Software web",
     projectType: "Propuesta conceptual (proyecto personal)",
     thumbnailURL: "/adi-baidambu/thumbnail-6.jpeg",

@@ -5,7 +5,7 @@ import Link from "next/link";
 
 export default function Home() {
   return (
-    <div className="flex flex-col gap-24">
+    <div className="flex flex-col gap-24 sm:w-[526px] lg:w-[726px] mx-auto">
       <section className={text.mainBanner.banner}>
         <h1 className={text.mainBanner.bannerTitle}>
           Más ganancia en su negocio
@@ -27,7 +27,7 @@ export default function Home() {
         <h2 className={text.sections.title}>
           Casos de estudio
         </h2>
-        <div className="grid grid-cols-1 gap-12 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-4">
+        <div className="grid grid-cols-1 gap-12 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-2">
           {portfolioProjects.map((project) => (
             <Link
               key={project.id}

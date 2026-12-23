@@ -17,7 +17,7 @@ export function SlideBlock({ block, layout, slideTitle, type }: SlideBlockProps)
         <h3 className={`break-words ${text.h3}`}>{block.heading}</h3>
       )}
       {block.text && (
-        <p className={`break-words ${text[layout.blockText]}`}>{block.text}</p>
+        <p className={`break-words dark:text-[#c7c7c7] ${text[layout.blockText]}`}>{block.text}</p>
       )}
       <div className="grid flex-col-1 md:flex-col-1 gap-4">
         {block.items && block.items.length > 0 && (

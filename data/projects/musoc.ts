@@ -5,7 +5,7 @@ const musoc: PortfolioProject = {
     title: "Tocar, fallar, volver a tocar: cuando comprar un tiquete en línea cuesta más que ir a la ventanilla",
     client: "Musoc",
     description:
-      "Simplificando la selección de asientos al comprar un tiquete de bus online (desde el celular). Sin tener que ir a comprarlo presencialmente",
+      "Simplificando la selección de asientos al comprar un tiquete de bus online desde el celular (sin tener que comprarlo presencialmente)",
     category: "Software web, rediseño",
     projectType: "Propuesta conceptual (proyecto personal)",
     thumbnailURL: "/musoc/thumbnail-1.webp",

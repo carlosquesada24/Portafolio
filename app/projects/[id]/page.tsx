@@ -50,7 +50,7 @@ async function ProjectDetailContent({ params }: ProjectDetailPageProps) {
 
   return (
     <main className="min-h-screen overflow-hidden text-pretty">
-      <div className="mx-auto w-full max-w-7xl pb-24 sm:px-10 lg:px-16">
+      <div className="mx-auto w-full sm:w-[526px] lg:w-[726px] pb-24">
         <Link
           className="inline-flex py-5 text-sm font-semibold underline decoration-[#858174] underline-offset-4 transition-colors hover:text-[#777365] focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#777365] motion-reduce:transition-none sm:py-7"
           href="/"
