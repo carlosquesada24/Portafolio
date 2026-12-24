@@ -64,5 +64,7 @@ body {
 }
 
 @layer base {
-
+  img {
+    max-width: none;
+  }
 }
