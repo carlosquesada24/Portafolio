@@ -10,6 +10,7 @@ export const text = {
   projectsCard: {
     title: "text-[18px] font-bold mb-2 text-start",
     description: "text-[14px] text-[#55534c] dark:text-[#c7c7c7] text-start",
+    category: "text-[14px] p-2 bg-black text-white dark:bg-white dark:text-black mt-2 inline-block rounded-[6px]"
   },
   projectDetails: {
     mainTitle: "mx-auto max-w-6xl break-words text-[40px] w-full text-pretty font-bold leading-[0.94] tracking-[-0.065em]",

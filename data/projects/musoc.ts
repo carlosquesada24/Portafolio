@@ -9,6 +9,7 @@ const musoc: PortfolioProject = {
     category: "Software web, rediseño",
     projectType: "Propuesta conceptual (proyecto personal)",
     thumbnailURL: "/musoc/thumbnail-1.webp",
+    industry: "Transporte",
     slides: [
       {
         title: "El problema",

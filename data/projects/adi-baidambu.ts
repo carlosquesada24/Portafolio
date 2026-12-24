@@ -8,6 +8,7 @@ const adiBaidambu: PortfolioProject = {
   category: "Software web",
   projectType: "Propuesta conceptual (proyecto personal)",
   thumbnailURL: "/adi-baidambu/thumbnail-6.jpeg",
+  industry: "Finanzas",
   slides: [
     {
       title: "Los problemas",

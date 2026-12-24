@@ -27,7 +27,7 @@ export default function Home() {
         <h2 className={`${text.sections.title} mb-8`}>
           Casos de estudio
         </h2>
-        <div className="grid grid-cols-1 gap-12 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-2">
+        <div className="grid grid-cols-1 gap-12 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-2 text-start">
           {portfolioProjects.map((project) => (
             <Link
               key={project.id}
@@ -44,6 +44,7 @@ export default function Home() {
               />
               <h3 className={text.projectsCard.title}>{project.title}</h3>
               <p className={text.projectsCard.description}>{project.description}</p>
+              <p className={text.projectsCard.category}>{project.industry}</p>
             </Link>
           ))}
         </div>

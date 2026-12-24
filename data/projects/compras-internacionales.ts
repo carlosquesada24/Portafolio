@@ -9,6 +9,7 @@ const comprasInternacionales: PortfolioProject = {
     category: "Software web",
     projectType: "Proyecto en progreso · planificación inicial (pre-propuesta)",
     thumbnailURL: "/chinese-purchases-platform/thumbnail-4.jpeg",
+    industry: "Logística compras internacionales",
     slides: [
       // {
       //   title: "Compras internacionales en un solo lugar",

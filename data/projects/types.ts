@@ -23,4 +23,5 @@ export interface PortfolioProject {
   projectType: string;
   thumbnailURL: string;
   slides: ProjectSlide[];
+  industry: string;
 }
