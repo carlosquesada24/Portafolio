@@ -2,6 +2,8 @@ import type { PortfolioProject } from "./types";
 import musoc from "./musoc";
 import adiBaidambu from "./adi-baidambu";
 import comprasInternacionales from "./compras-internacionales";
+import cpnInventarios from "./cpn-inventarios";
+
 
 export type {
   PortfolioProject,
@@ -14,6 +16,7 @@ const portfolioProjects: PortfolioProject[] = [
   musoc,
   adiBaidambu,
   comprasInternacionales,
+  cpnInventarios
 ];
 
 export default portfolioProjects;
