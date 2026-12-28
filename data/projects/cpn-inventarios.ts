@@ -7,7 +7,7 @@ const musoc: PortfolioProject = {
   description: "Control de inventarios sin ser experto en Excel ni tecnología",
   category: "Software web, rediseño",
   projectType: "Propuesta conceptual (proyecto personal)",
-  thumbnailURL: "/musoc/thumbnail-2.webp",
+  thumbnailURL: "/cpn-inventory/thumbnail-2.png",
   industry: "Inventarios, restaurante",
   slides: [
     {
