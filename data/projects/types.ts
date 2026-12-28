@@ -2,9 +2,9 @@ export type SlideType = "content" | "flow";
 
 export interface ProjectBlock {
   heading?: string;
-  text?: string;
+  paragraphList: string[];
   items?: string[];
-  image?: string;
+  images: string[];
 }
 
 export interface ProjectSlide {

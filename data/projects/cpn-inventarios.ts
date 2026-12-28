@@ -16,7 +16,8 @@ const musoc: PortfolioProject = {
         
         blocks: [
           {
-            text: "El gerente general y el asistente destinaban 12 horas fijas en 2 días de fin de semana únicamente en el conteo de inventarios y en el control de los mismos (cálculo del inventario final del período) sin contar otras áreas en Excel. ",
+            paragraphList: ["El gerente general y el asistente destinaban 12 horas fijas en 2 días de fin de semana únicamente en el conteo de inventarios y en el control de los mismos (cálculo del inventario final del período) sin contar otras áreas en Excel. "],
+            images: [],
             items: [
               "En la web de Musoc, el seleccionar los asientos a comprar es frustrante por 3 razones. Primero, los bloques son tan pequeños que muchas veces hay que tocarlos 3 veces o más con cierta fuerza y precisión para que se 'seleccionen' (hay que usar el dedo como un sniper). Segundo, cuesta distinguir cuál asiento escogiste y cuáles están ocupados porque la señalización no es suficientemente clara como para saber de un vistazo. Tercero, la fecha aparece como '09/23/2026' como: mes/día/año, un formato que fuerza más a gastar energía al pensar.",
               
@@ -32,7 +33,8 @@ const musoc: PortfolioProject = {
           {
             heading: "01 - Asientos difíciles de seleccionar ",
             // text: "Asiento “9” seleccionado. Teléfono celular",
-            image: "/musoc/antes-selector-de-asientos-smartphone.png",
+            paragraphList: [""],
+            images: ["/musoc/antes-selector-de-asientos-smartphone.png"],
             items: [
               "Los bloques de los asientos son muy pequeños y cuesta seleccionarlos desde el celular.",
               "No se distingue fácil qué asiento seleccionó el usuario y cuáles están ocupados.",
@@ -40,7 +42,8 @@ const musoc: PortfolioProject = {
           },
           {
             heading: "02 - Fechas no tan fáciles de entender",
-            image: "/musoc/antes-formulario-smartphone.png",
+            paragraphList: [""],
+            images: ["/musoc/antes-formulario-smartphone.png"],
             items: [
               "La fecha del viaje se muestra en formato mes/día/año (09/23/2026), poco natural en Costa Rica.",
               "Por ejemplo: 09/23/2026 en vez de 'Viernes 23 de septiembre, 2026.'",
@@ -52,8 +55,8 @@ const musoc: PortfolioProject = {
         title: "El guía",
         blocks: [
           {
-            text: "Lo noté como usuario cuando tenía que comprar el tiquete para ir a San José 2 días antes de mi vuelo a Estados Unidos, o sea iba con prisa. Como desarrollador de software, sé que cada paso confuso en una compra es un cliente que duda, se frustra o se va. Por eso lo tomé como ejercicio de rediseño",
-         
+            paragraphList: ["Lo noté como usuario cuando tenía que comprar el tiquete para ir a San José 2 días antes de mi vuelo a Estados Unidos, o sea iba con prisa. Como desarrollador de software, sé que cada paso confuso en una compra es un cliente que duda, se frustra o se va. Por eso lo tomé como ejercicio de rediseño"],
+            images: [],
           },
         ],
       },
@@ -64,7 +67,8 @@ const musoc: PortfolioProject = {
         blocks: [
           {
             heading: "01 - Más grande, más fácil",
-            image: "/musoc/solucion-seleccion-asientos.png",
+            paragraphList: [""],
+            images: ["/musoc/solucion-seleccion-asientos.png"],
             items: [
               "Asientos más grandes, cómodos de tocar con el dedo.",
               "Colores claros por estado: gris = disponible, verde = seleccionado, rojo = no disponible.",
@@ -74,7 +78,8 @@ const musoc: PortfolioProject = {
           },
           {
             heading: "02 - Fechas sin pensar",
-            image: "/musoc/solucion-formulario-paso-2.png",
+            paragraphList: [""],
+            images: ["/musoc/solucion-formulario-paso-2.png"],
             items: [
               'Fecha en lenguaje natural: "Viernes 25 de septiembre, 2026".',
               "Las fechas pasadas aparecen deshabilitadas, para que no puedas escoger un día que ya pasó."

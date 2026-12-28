@@ -39,7 +39,8 @@ const comprasInternacionales: PortfolioProject = {
           //   text: "La información está desconectada, desvinculada en múltiples lugares. A pesar de ser información real no muestra todo el panorama completo. Por ejemplo: Productos en AliExpress, Cálculos de costos en Excel (con algunos detalles de los productos), Información de clientes, pedidos y tiempos de entrega en Notion (con algunos detalles de los productos, costos, etc), Comunicación con los clientes por WhatsApp.  Esto provoca varias cosas: 1- Hayan muchos pasos de copiar y pegar mecánicos para modificar los datos, las piezas del Lego, los ladrillos que, unidos, le han sentido a la casa como un todo nuevo y diferente: pasos que no son necesarios en sí aunque el resultado sí lo sea. 2- Más posibilidades de errores al ingresar los datos: pegar datos del producto 2 en el producto 1 del Excel o el Notion, vincular el producto 5 con el cliente 3 cuando era para el 2 y 3- Y más horas de trabajo después de las 5 de la tarde. Frustración porque se siente que el despegue del negocio se atrasa cada vez más ya que esas valiosas de trabajo después de las 5 de la tarde de su trabajo principal a tiempo completo de lunes a viernes, muchas veces no se destina a avanzar con el negocio resolviendo problemas complejos o a vender, sino a tareas operativas mecánicas, como corregir información mal pegada. ",
           // },
            {
-            text: "La información está desconectada, desvinculada en múltiples lugares. A pesar de ser información real no muestra todo el panorama completo. Por ejemplo:",
+            paragraphList: ["La información está desconectada, desvinculada en múltiples lugares. A pesar de ser información real no muestra todo el panorama completo. Por ejemplo:"],
+            images: [],
             items: [
               "Productos en AliExpress",
               "Cálculos de costos en Excel (con algunos detalles de los productos)",
@@ -50,18 +51,18 @@ const comprasInternacionales: PortfolioProject = {
           },
           {
             heading: "01 - Mucho copiar y pegar",
-            text: "Hayan muchos mecánicos para modificar los datos, las piezas del Lego, los ladrillos que, unidos, le han sentido a la casa como un todo nuevo y diferente: pasos que no son necesarios en sí aunque el resultado sí lo sea.",
-            image: "/chinese-purchases-platform/Pasos para ver el estado actual de una compra de un cliente.png",
+            paragraphList: ["Hayan muchos mecánicos para modificar los datos, las piezas del Lego, los ladrillos que, unidos, le han sentido a la casa como un todo nuevo y diferente: pasos que no son necesarios en sí aunque el resultado sí lo sea."],
+            images: ["/chinese-purchases-platform/Pasos para ver el estado actual de una compra de un cliente.png"],
           },
           {
             heading: "02 - Más errores",
-            text: "Se disparan las posibilidades de errores al ingresar los datos: pegar datos del producto 2 en el producto 1 del Excel o el Notion, vincular el producto 5 con el cliente 3 cuando era para el 2",
-             image: "/chinese-purchases-platform/Errores manuales, desvinculados los productos de los clientes.png",
+            paragraphList: ["Se disparan las posibilidades de errores al ingresar los datos: pegar datos del producto 2 en el producto 1 del Excel o el Notion, vincular el producto 5 con el cliente 3 cuando era para el 2"],
+            images: ["/chinese-purchases-platform/Errores manuales, desvinculados los productos de los clientes.png"],
           },
           {
             heading: "03 - Más horas de trabajo (innecesarias)",
-            text: "Después de las 5 de la tarde. Frustración porque se siente que el despegue del negocio se atrasa cada vez más ya que esas valiosas de trabajo después de las 5 de la tarde de su trabajo principal a tiempo completo de lunes a viernes, muchas veces no se destina a avanzar con el negocio resolviendo problemas complejos o a vender, sino a tareas operativas mecánicas, como corregir información mal pegada.",
-            image: "/chinese-purchases-platform/Division de horas trabajadas.png"
+            paragraphList: ["Después de las 5 de la tarde. Frustración porque se siente que el despegue del negocio se atrasa cada vez más ya que esas valiosas de trabajo después de las 5 de la tarde de su trabajo principal a tiempo completo de lunes a viernes, muchas veces no se destina a avanzar con el negocio resolviendo problemas complejos o a vender, sino a tareas operativas mecánicas, como corregir información mal pegada."],
+            images: ["/chinese-purchases-platform/Division de horas trabajadas.png"]
           }
         ],
       }, 
@@ -70,10 +71,13 @@ const comprasInternacionales: PortfolioProject = {
         subtitle: "Hallazgos de estudio de mercado",
         blocks: [
           {
-            text: "He visto este patrón en otros escenarios pero con una máscara diferente. Desde recopilar facturas para contabilidad y finanzas personales, es una mierda y el esfuerzo se siente grande, a pesar de que no es levantar 200 kg en el gimnasio. Muchas veces eso y los errores vienen de resolver muchas tareitas pequeñas y de que no haya claridad en la información ni en cómo se ejecuta correctamente de forma simple. Soy Carlos Quesada, desarrollador de sistemas de información. Antes de proponer nada, estudié cómo Amazon y AliExpress resuelven las compras y el trackeo"
+            paragraphList: ["He visto este patrón en otros escenarios pero con una máscara diferente. Desde recopilar facturas para contabilidad y finanzas personales, es una mierda y el esfuerzo se siente grande, a pesar de que no es levantar 200 kg en el gimnasio. Muchas veces eso y los errores vienen de resolver muchas tareitas pequeñas y de que no haya claridad en la información ni en cómo se ejecuta correctamente de forma simple. Soy Carlos Quesada, desarrollador de sistemas de información. Antes de proponer nada, estudié cómo Amazon y AliExpress resuelven las compras y el trackeo"],
+            images: [],
           },
           {
             heading: "Lo que hacen bien: ",
+            paragraphList: [""],
+            images: [],
             items: [
               "Ambas cuentan con una lógica de compra amplia",
               "AliExpress presenta interfaces más intuitivas que Amazon, aunque sigue siendo limitadas.",
@@ -81,6 +85,8 @@ const comprasInternacionales: PortfolioProject = {
           },
          {
             heading: "Lo que les falta:",
+            paragraphList: [""],
+            images: ["/chinese-purchases-platform/Aliexpress - View orders Finished - Desktop.png"],
             items: [
               "Ninguna tiene una forma sencilla de manejar clientes (un CRM).",
               "Están pensadas para la compra individual, no para coordinar compras de varios clientes en varias plataformas.",
@@ -88,7 +94,6 @@ const comprasInternacionales: PortfolioProject = {
               "Sus pantallas funcionan, pero cuestan, sobre todo para alguien que no es muy ágil con la tecnología o que está trabajando todo el día.",
               "En AliExpress y Temu hay que verificar la confiabilidad del producto y del proveedor, porque no todos cumplen los estándares que anuncian."
             ],
-             image: "/chinese-purchases-platform/Aliexpress - View orders Finished - Desktop.png",
           }
         ],
       },
@@ -112,7 +117,8 @@ const comprasInternacionales: PortfolioProject = {
         subtitle: "Solución propuesta",
         blocks: [
           {
-            text: "Una aplicación web de gestión interna que crece por etapas:",
+            paragraphList: ["Una aplicación web de gestión interna que crece por etapas:"],
+            images: [],
             items: [
             
               "Centralizar. Clientes, compras, subcompras y productos en un solo lugar, accesible desde el celular o la computadora.",
@@ -152,39 +158,33 @@ const comprasInternacionales: PortfolioProject = {
         blocks: [
           {
             heading: "Paso 1",
-            text: "Clickear el botón “Agregar compra” debajo del título “Todas las compras",
-            image:
-              "/chinese-purchases-platform/flujo-1/crear-compra-paso-1.png",
+            paragraphList: ["Clickear el botón “Agregar compra” debajo del título “Todas las compras"],
+            images: ["/chinese-purchases-platform/flujo-1/crear-compra-paso-1.png"],
           },
           {
             heading: "Paso 2",
-            text: "Rellenar la información principal del formulario y clickear “Siguiente”",
-            image:
-              "/chinese-purchases-platform/flujo-1/crear-compra-paso-2.png",
+            paragraphList: ["Rellenar la información principal del formulario y clickear “Siguiente”"],
+            images: ["/chinese-purchases-platform/flujo-1/crear-compra-paso-2.png"],
           },
           {
             heading: "Paso 3",
-            text: "Seleccionar si es una compra de una o múltiples plataformas y clickear “Crear”",
-            image:
-              "/chinese-purchases-platform/flujo-1/crear-compra-paso-3.png",
+            paragraphList: ["Seleccionar si es una compra de una o múltiples plataformas y clickear “Crear”"],
+            images: ["/chinese-purchases-platform/flujo-1/crear-compra-paso-3.png"],
           },
           {
             heading: "Paso 4",
-            text: "Agregar los productos",
-            image:
-              "/chinese-purchases-platform/flujo-1/crear-compra-paso-4.png",
+            paragraphList: ["Agregar los productos"],
+            images: ["/chinese-purchases-platform/flujo-1/crear-compra-paso-4.png"],
           },
           {
             heading: "Paso 5",
-            text: "Rellenar la información de cada producto en específico al clickear la tarjeta de cada uno",
-            image:
-              "/chinese-purchases-platform/flujo-1/crear-compra-paso-5.png",
+            paragraphList: ["Rellenar la información de cada producto en específico al clickear la tarjeta de cada uno"],
+            images: ["/chinese-purchases-platform/flujo-1/crear-compra-paso-5.png"],
           },
           {
             heading: "Paso 6",
-            text: "Rellenar la información de pago y clickear el botón 'Guardar compra'",
-            image:
-              "/chinese-purchases-platform/flujo-1/crear-compra-paso-6.png",
+            paragraphList: ["Rellenar la información de pago y clickear el botón 'Guardar compra'"],
+            images: ["/chinese-purchases-platform/flujo-1/crear-compra-paso-6.png"],
           },
           // {
           //   heading: "Wireframe",

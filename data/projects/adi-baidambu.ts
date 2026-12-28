@@ -16,13 +16,13 @@ const adiBaidambu: PortfolioProject = {
       
       blocks: [
         {
-          text: "Los miembros de la junta les cuesta tener claridad en los números financieros porque están desordenados entre el mar de información en múltiples lugares:  facturas físicas, en correo, descargadas en la computadora, descargadas en el celular, las perdidas, las dañadas; archivo de Excel, notas de cuaderno, mensajes del chat del grupo de WhatsApp. Eso lo juega en contra porque:",
+          paragraphList: ["Los miembros de la junta les cuesta tener claridad en los números financieros porque están desordenados entre el mar de información en múltiples lugares:  facturas físicas, en correo, descargadas en la computadora, descargadas en el celular, las perdidas, las dañadas; archivo de Excel, notas de cuaderno, mensajes del chat del grupo de WhatsApp. Eso lo juega en contra porque:"],
           items: [
             "Primero, es más difícil tomar decisiones, darle luz verde o apagar proyectos prometedores porque falta o hay exceso de presupuesto financiero (hasta que chocan con pared).",
             "Segundo, cuesta obtener más financiación con entidades bancarias, ciudadanos y proyectos de ley porque no transmiten confianza ya que no proyectan las finanzas transparentes y accesibles para los demás.",
             "Tercero, no poder destinar suficiente tiempo en familia por tener que trabajar después de la jornada laboral en buscar facturas, escribirlos en un cuaderno y un Excel, verificar y analizar por qué no cuadran los números.",
           ],
-          image: "/adi-baidambu/caos vs orden en finanzas.svg"
+          images: ["/adi-baidambu/caos vs orden en finanzas.svg"]
         },
       ],
     },
@@ -31,13 +31,13 @@ const adiBaidambu: PortfolioProject = {
       subtitle: "Ciudadanos del barrio",
       blocks: [
         {
-          text: "Es pan de cada día que el bus pase a una hora distinta a la que debería, entre 10 minutos antes o después. Lo que provoca el tener que alistarse en carreras o el perder el bus y tener que tomar otro 30 minutos, 1 hora o hasta 2 horas después ",
+          paragraphList: ["Es pan de cada día que el bus pase a una hora distinta a la que debería, entre 10 minutos antes o después. Lo que provoca el tener que alistarse en carreras o el perder el bus y tener que tomar otro 30 minutos, 1 hora o hasta 2 horas después "],
           items: [
             "La empresa del bus no actualiza los horarios de los buses, sobre todo porque en estos casos, son detalles muy pequeños e imposibles de controlar como: si hay o no hay presa, si el chofer del bus duró un poco más yendo al baño o almorzando…",
             "Es frustrante el tener que alistarse en carreras, perder el bus y atrasarse 1-2 horas o más para ir a hacer mandados, una cita en el hospital (que son difíciles de obtener una), etc",
             "¿Por qué aguantar un pésimo servicio al cliente, incluso si el ciudadano paga sus impuestos? ",
           ],
-          image: "/adi-baidambu/llegar-tarde-al-bus.png"
+          images: ["/adi-baidambu/llegar-tarde-al-bus.png"]
         },
       ],
     },
@@ -46,7 +46,8 @@ const adiBaidambu: PortfolioProject = {
       subtitle: "ADI Baidambú",
       blocks: [
         {
-          text: "Ni las apps de finanzas del mercado ni las enfocadas para asociaciones resuelven lo básico, pero se quedan cortas cuando se trata de englobar y vincular las áreas de: finanzas, proyectos y reportes por períodos. Ahí entra mi perfil ya que soy desarrollador de software con formación técnica en contabilidad",
+          paragraphList: ["Ni las apps de finanzas del mercado ni las enfocadas para asociaciones resuelven lo básico, pero se quedan cortas cuando se trata de englobar y vincular las áreas de: finanzas, proyectos y reportes por períodos. Ahí entra mi perfil ya que soy desarrollador de software con formación técnica en contabilidad"],
+          images: [],
         },
       ],
     },
@@ -91,6 +92,8 @@ const adiBaidambu: PortfolioProject = {
       blocks: [
         {
           heading: "Incluye",
+          paragraphList: [""],
+          images: [],
           items: [
             "Finanzas simples: Registro de ingresos y egresos, con filtros por fecha, tipo y monto.",
             "Detalle de cada movimiento: Más allá del básico (titulo, monto y categoría). Esto para poder ver la evolución y tener más control de quién hizo qué",
@@ -100,6 +103,8 @@ const adiBaidambu: PortfolioProject = {
         },
         {
           heading: "No incluye (por ahora)",
+          paragraphList: [""],
+          images: [],
           items: [
             "Extracción de montos automática: con base en la carga de facturas",
             "Gestión de proyectos: con sus tareas relacionadas y porcentaje de progreso",
@@ -116,28 +121,28 @@ const adiBaidambu: PortfolioProject = {
       blocks: [
         {
           heading: "Paso 1",
-          text: "Clickear el botón “Agregar” debajo de “Todos los movimientos”",
-          image: "/adi-baidambu/registrar-paso-1.png",
+          paragraphList: ["Clickear el botón “Agregar” debajo de “Todos los movimientos”"],
+          images: ["/adi-baidambu/registrar-paso-1.png"],
         },
         {
           heading: "Paso 2",
-          text: "Ingresar los datos principales",
-          image: "/adi-baidambu/registrar-paso-2.png",
+          paragraphList: ["Ingresar los datos principales"],
+          images: ["/adi-baidambu/registrar-paso-2.png"],
         },
         {
           heading: "Paso 3",
-          text: "Ingresar los datos detalles",
-          image: "/adi-baidambu/registrar-paso-3.png",
+          paragraphList: ["Ingresar los datos detalles"],
+          images: ["/adi-baidambu/registrar-paso-3.png"],
         },
         {
           heading: "Paso 4",
-          text: "Ingresar los datos de trazabilidad (no son obligatorios llenarlos de una vez)",
-          image: "/adi-baidambu/registrar-paso-4.png",
+          paragraphList: ["Ingresar los datos de trazabilidad (no son obligatorios llenarlos de una vez)"],
+          images: ["/adi-baidambu/registrar-paso-4.png"],
         },
         {
           heading: "Listo",
-          text: "La nueva transacción aparece y los montos fueron actualizados",
-          image: "/adi-baidambu/registrar-listo.png",
+          paragraphList: ["La nueva transacción aparece y los montos fueron actualizados"],
+          images: ["/adi-baidambu/registrar-listo.png"],
         },
       ],
     },
@@ -148,28 +153,28 @@ const adiBaidambu: PortfolioProject = {
       blocks: [
         {
           heading: "Paso 1",
-          text: "Clickear la tarjeta de la transacción a eliminar",
-          image: "/adi-baidambu/eliminar-paso-1.png",
+          paragraphList: ["Clickear la tarjeta de la transacción a eliminar"],
+          images: ["/adi-baidambu/eliminar-paso-1.png"],
         },
         {
           heading: "Paso 2",
-          text: "Clickear el botón rojo “Eliminar” de abajo",
-          image: "/adi-baidambu/eliminar-paso-2.png",
+          paragraphList: ["Clickear el botón rojo “Eliminar” de abajo"],
+          images: ["/adi-baidambu/eliminar-paso-2.png"],
         },
         {
           heading: "Paso 3",
-          text: "Clickear el botón rojo para confirmar de abajo",
-          image: "/adi-baidambu/eliminar-paso-3.png",
+          paragraphList: ["Clickear el botón rojo para confirmar de abajo"],
+          images: ["/adi-baidambu/eliminar-paso-3.png"],
         },
         {
           heading: "Paso 4",
-          text: "Esperar un segundo la redirección automática",
-          image: "/adi-baidambu/eliminar-paso-4.png",
+          paragraphList: ["Esperar un segundo la redirección automática"],
+          images: ["/adi-baidambu/eliminar-paso-4.png"],
         },
         {
           heading: "Listo",
-          text: "La tarjeta no aparece y los montos fueron actualizados",
-          image: "/adi-baidambu/eliminar-listo.png",
+          paragraphList: ["La tarjeta no aparece y los montos fueron actualizados"],
+          images: ["/adi-baidambu/eliminar-listo.png"],
         },
       ],
     },
