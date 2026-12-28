@@ -1,93 +1,94 @@
 import type { PortfolioProject } from "./types";
 
 const musoc: PortfolioProject = {
-    id: 4,
-    title: "De fines de semana enteros a unos cuantos clicks",
-    client: "CPN",
-       description:
-      "Control de inventarios sin ser experto en Excel ni tecnología",
-    category: "Software web, rediseño",
-    projectType: "Propuesta conceptual (proyecto personal)",
-    thumbnailURL: "/musoc/thumbnail-2.webp",
-    industry: "Inventarios, restaurante",
-    slides: [
-      {
-        title: "El problema",
-        
-        blocks: [
-          {
-            paragraphList: ["El gerente general y el asistente destinaban 12 horas fijas en 2 días de fin de semana únicamente en el conteo de inventarios y en el control de los mismos (cálculo del inventario final del período) sin contar otras áreas en Excel. "],
-            images: [],
-            items: [
-              "En la web de Musoc, el seleccionar los asientos a comprar es frustrante por 3 razones. Primero, los bloques son tan pequeños que muchas veces hay que tocarlos 3 veces o más con cierta fuerza y precisión para que se 'seleccionen' (hay que usar el dedo como un sniper). Segundo, cuesta distinguir cuál asiento escogiste y cuáles están ocupados porque la señalización no es suficientemente clara como para saber de un vistazo. Tercero, la fecha aparece como '09/23/2026' como: mes/día/año, un formato que fuerza más a gastar energía al pensar.",
-              
-                "Provoca frustración, tirar la toalla al intentarlo en línea; menospreciar el tiempo de las personas y tener que ir a comprarlo en el local presencial. Aumentando los costos para ambas partes, por un lado los clientes que se llevan la amarga experiencia, no recomiendan el lugar; por el otro lado el negocio aumentan los costos del marketing, las ventas, operativo. Sin contar que es muy probable que la gestión de la información interna sea igual o más compleja",
-              "¿Para qué gastar energía mental en resolver un problema insignificante en vez de reservarlo para los realmente importantes? Problemas de su propio trabajo, negocio y vida",
-            ],
-          },
-        ],
-      },
-      {
-        title: "Puntos débiles, detalle uno por uno",
-        blocks: [
-          {
-            heading: "01 - Asientos difíciles de seleccionar ",
-            // text: "Asiento “9” seleccionado. Teléfono celular",
-            paragraphList: [""],
-            images: ["/musoc/antes-selector-de-asientos-smartphone.png"],
-            items: [
-              "Los bloques de los asientos son muy pequeños y cuesta seleccionarlos desde el celular.",
-              "No se distingue fácil qué asiento seleccionó el usuario y cuáles están ocupados.",
-            ],
-          },
-          {
-            heading: "02 - Fechas no tan fáciles de entender",
-            paragraphList: [""],
-            images: ["/musoc/antes-formulario-smartphone.png"],
-            items: [
-              "La fecha del viaje se muestra en formato mes/día/año (09/23/2026), poco natural en Costa Rica.",
-              "Por ejemplo: 09/23/2026 en vez de 'Viernes 23 de septiembre, 2026.'",
-            ],
-          },
-        ],
-      },
-         {
-        title: "El guía",
-        blocks: [
-          {
-            paragraphList: ["Lo noté como usuario cuando tenía que comprar el tiquete para ir a San José 2 días antes de mi vuelo a Estados Unidos, o sea iba con prisa. Como desarrollador de software, sé que cada paso confuso en una compra es un cliente que duda, se frustra o se va. Por eso lo tomé como ejercicio de rediseño"],
-            images: [],
-          },
-        ],
-      },
-    
+  id: 4,
+  title: "De fines de semana enteros a unos cuantos clicks",
+  client: "CPN",
+  description: "Control de inventarios sin ser experto en Excel ni tecnología",
+  category: "Software web, rediseño",
+  projectType: "Propuesta conceptual (proyecto personal)",
+  thumbnailURL: "/musoc/thumbnail-2.webp",
+  industry: "Inventarios, restaurante",
+  slides: [
+    {
+      title: "El problema",
 
+      blocks: [
         {
-        title: "El plan como solución",
-        blocks: [
-          {
-            heading: "01 - Más grande, más fácil",
-            paragraphList: [""],
-            images: ["/musoc/solucion-seleccion-asientos.png"],
-            items: [
-              "Asientos más grandes, cómodos de tocar con el dedo.",
-              "Colores claros por estado: gris = disponible, verde = seleccionado, rojo = no disponible.",
-              "Una leyenda visible arriba del mapa que explica cada color.",
-              "Un contador que confirma cuántos asientos seleccionaste, sin tener que revisar el mapa otra vez."
-            ],
-          },
-          {
-            heading: "02 - Fechas sin pensar",
-            paragraphList: [""],
-            images: ["/musoc/solucion-formulario-paso-2.png"],
-            items: [
-              'Fecha en lenguaje natural: "Viernes 25 de septiembre, 2026".',
-              "Las fechas pasadas aparecen deshabilitadas, para que no puedas escoger un día que ya pasó."
-            ],
-          },
-        ],
-      },
-    ],
-  };
+          paragraphList: [
+            "El gerente general y el asistente destinaban 12 horas fijas en 2 días de fin de semana únicamente en el conteo de inventarios, cálculo del inventario final por período y calculo de platillos vendidos (sin contar otras áreas).",
+            "¿Por qué? Por exceso de trabajo manual-mecánico (innecesario) en la gestión de la información",
+            "Todo esto “copiando y pegando” en Excel, Word. En las opciones “gratis” o “baratas”",
+            "",
+            "",
+            "",
+            "Además, reestructuraban el Excel frecuentemente porque se les desordenaba mucho la información y se volvía inviable. Lo hacían al ver decenas de tutoriales de videos en YouTube del estilo: '¿Cómo crear el sistema inventarios en Excel?'",
+            "Sin contar que el asistente está pendiente del WhatsApp por si el equipo de cocina le envíen los datos de los ingredientes que están bajos de stock (nombre y cantidad) para que él mismo lo rellene en el Excel y rellenar el stock al comprar la cantidad necesaria a los proveedor y no esperar a quedarse sin existencias. Porque obviamente eso provocaría menos ventas, ya que el cliente queda insatisfecho porque, por ejemplo, como no hay pescado, entonces no puede haber ceviche o no hay platillos relacionados a eso que hace falta. Lo hacen 1 vez fija cada domingo y cuando surja la emergencia",
+          ],
+          images: [],
+          items: [],
+        },
+      ],
+    },
+    {
+      title: "Puntos débiles, detalle uno por uno",
+      blocks: [
+        {
+          heading: "01 - Conteo de ingresos y mermas",
+          paragraphList: [
+            "Contaba manualmente los ingresos de mercadería y las mermas en un Word (un archivo por cada mes y en cada archivo estaba separado por cuatro columnas generales, que cada una vendría siendo una semana de ese mismo mes.) listando cada una de los ingredientes “proteínas” en crudo.",
+          ],
+          images: [
+            "/cpn-inventory/Conteo Inventarios CPN - mariscos - Word.png",
+          ],
+          items: [],
+        },
+        {
+          heading: "02 - Calculo de platillos vendidos: ",
+          paragraphList: [
+            "Luego eso lo copiaba y pegaba manualmente el resultado de la resta en cada ingrediente de proteina correspondiente en el otro archivo, uno de conteo de platillos vendidos de “carnes” (cerdo, res y pollo) de Excel, donde: Se calcula la cantidad de los platillos de proteína vendidos por semana y con eso también se obtiene el cálculo de inventario final para la siguiente hoja de cálculo.",
+            "Lo cual, para el cálculo de platillos vendidos, tenía cierto “truco” porque había que hacer una conversión entre ingredientes de proteínas y platillos de proteínas. Había que sacar la porción de la cantidad general del ingrediente de proteína a cada platillo vendido. Lo cual, por cierto, eso también era difícil.",
+          ],
+          images: [
+            "/cpn-inventory/Inventarios CPN - Hoja conteo de mariscos - 2 porciones - Excel.png",
+          ],
+          items: [],
+        },
+        {
+          heading: "03 - Calculo del inventario final",
+          paragraphList: [
+            "Calculo de inventario final: Se toma el inventario inicial, calculo de ingresos menos mermas, ventas del periodo y la resta para obtenerlo",
+          ],
+          images: [
+            "/cpn-inventory/Inventarios CPN - Hoja de inventario de mariscos - Excel.png",
+          ],
+          items: [],
+        },
+      ],
+    },
+    {
+      title: "El guía",
+      blocks: [
+        {
+          paragraphList: [
+            "Entiendo el desorden porque: #1 Me enseñaron que los archivos están muy complejos de comprender. #2 He tenido que revisar facturas en el Trabajo Comunal del colegio y es el mismo tipo de trabajo mecánico.",
+            "Pero en este caso es peor porque urge constantemente.",
+          ],
+          images: [],
+        },
+      ],
+    },
+
+    {
+      title: "¡Resto en construcción!",
+      blocks: [
+        {
+          paragraphList: [""],
+          images: [],
+        },
+      ],
+    },
+  ],
+};
 
 export default musoc;

@@ -71,7 +71,7 @@ const comprasInternacionales: PortfolioProject = {
         subtitle: "Hallazgos de estudio de mercado",
         blocks: [
           {
-            paragraphList: ["He visto este patrón en otros escenarios pero con una máscara diferente. Desde recopilar facturas para contabilidad y finanzas personales, es una mierda y el esfuerzo se siente grande, a pesar de que no es levantar 200 kg en el gimnasio. Muchas veces eso y los errores vienen de resolver muchas tareitas pequeñas y de que no haya claridad en la información ni en cómo se ejecuta correctamente de forma simple. Soy Carlos Quesada, desarrollador de sistemas de información. Antes de proponer nada, estudié cómo Amazon y AliExpress resuelven las compras y el trackeo"],
+            paragraphList: ["He visto este patrón en otros escenarios pero con una máscara diferente. Desde recopilar facturas para contabilidad y finanzas personales, es una mierda y el esfuerzo se siente grande, a pesar de que no es levantar 200 kg en el gimnasio.", "Muchas veces eso y los errores vienen de resolver muchas tareitas pequeñas y de que no haya claridad en la información ni en cómo se ejecuta correctamente de forma simple.", "Soy Carlos Quesada, desarrollador de sistemas de información. Antes de proponer nada, estudié cómo Amazon y AliExpress resuelven las compras y el trackeo"],
             images: [],
           },
           {
