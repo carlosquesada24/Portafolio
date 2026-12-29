@@ -2,6 +2,8 @@ import { Suspense } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import portfolioProjects from "@/data/projects";
+import { emailCtaContent } from "@/data/cta";
+import { EmailCta } from "@/components/email-cta";
 import { text } from "@/lib/typography";
 import { ProjectHeader } from "./_components/project-header";
 import { ProjectMeta } from "./_components/project-meta";
@@ -92,6 +94,10 @@ async function ProjectDetailContent({ params }: ProjectDetailPageProps) {
           previousProject={previousProject}
           nextProject={nextProject}
         />
+
+        <div className="mt-16 sm:mt-24">
+          <EmailCta {...emailCtaContent} />
+        </div>
       </div>
     </main>
   );

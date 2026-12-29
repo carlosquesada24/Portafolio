@@ -1,4 +1,6 @@
 import portfolioProjects from "@/data/projects";
+import { emailCtaContent } from "@/data/cta";
+import { EmailCta } from "@/components/email-cta";
 import { text } from "@/lib/typography";
 import Image from "next/image";
 import Link from "next/link";
@@ -66,6 +68,10 @@ export default function Home() {
           Enviar mensaje por WhatsApp
         </a>
       </section>
+
+      <div className="pb-4 sm:pb-8">
+        <EmailCta {...emailCtaContent} />
+      </div>
     </div>
   );
 }
