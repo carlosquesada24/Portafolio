@@ -67,6 +67,22 @@ export default function Home() {
         >
           Enviar mensaje por WhatsApp
         </a>
+        <figure className="flex flex-col items-center gap-3">
+          <div className="overflow-hidden rounded-2xl border border-[#302F2C]/10 bg-white p-2 shadow-sm dark:border-[#EFEDE3]/20">
+            <img
+              src="/qr-main.svg"
+              alt="Código QR para abrir el portafolio de Carlos Quesada en https://portafolio-pi-pied-12.vercel.app/"
+              width={176}
+              height={176}
+              loading="lazy"
+              decoding="async"
+              className="block h-40 w-40 sm:h-44 sm:w-44"
+            />
+          </div>
+          <figcaption className="text-center text-sm leading-relaxed text-[#55534c] dark:text-[#c7c7c7]">
+            Para que lo compartas con alguien más
+          </figcaption>
+        </figure>
       </section>
 
       <div className="pb-4 sm:pb-8">
