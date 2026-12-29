@@ -15,14 +15,8 @@ const musoc: PortfolioProject = {
         title: "El problema",
         blocks: [
           {
-            paragraphList: [""],
+            paragraphList: ["En la web de Musoc, el seleccionar los asientos a comprar es frustrante por 3 razones. Primero, los bloques son tan pequeños que muchas veces hay que tocarlos 3 veces o más con cierta fuerza y precisión para que se 'seleccionen' (hay que usar el dedo como un sniper). Segundo, cuesta distinguir cuál asiento escogiste y cuáles están ocupados porque la señalización no es suficientemente clara como para saber de un vistazo. Tercero, la fecha aparece como '09/23/2026' como: mes/día/año, un formato que fuerza más a gastar energía al pensar.", "Provoca frustración, tirar la toalla al intentarlo en línea; menospreciar el tiempo de las personas y tener que ir a comprarlo en el local presencial. Aumentando los costos para ambas partes, por un lado los clientes que se llevan la amarga experiencia, no recomiendan el lugar; por el otro lado el negocio aumentan los costos del marketing, las ventas, operativo. Sin contar que es muy probable que la gestión de la información interna sea igual o más compleja", "¿Para qué gastar energía mental en resolver un problema insignificante en vez de reservarlo para los realmente importantes? Problemas de su propio trabajo, negocio y vida"],
             images: [],
-            items: [
-              "En la web de Musoc, el seleccionar los asientos a comprar es frustrante por 3 razones. Primero, los bloques son tan pequeños que muchas veces hay que tocarlos 3 veces o más con cierta fuerza y precisión para que se 'seleccionen' (hay que usar el dedo como un sniper). Segundo, cuesta distinguir cuál asiento escogiste y cuáles están ocupados porque la señalización no es suficientemente clara como para saber de un vistazo. Tercero, la fecha aparece como '09/23/2026' como: mes/día/año, un formato que fuerza más a gastar energía al pensar.",
-              
-                "Provoca frustración, tirar la toalla al intentarlo en línea; menospreciar el tiempo de las personas y tener que ir a comprarlo en el local presencial. Aumentando los costos para ambas partes, por un lado los clientes que se llevan la amarga experiencia, no recomiendan el lugar; por el otro lado el negocio aumentan los costos del marketing, las ventas, operativo. Sin contar que es muy probable que la gestión de la información interna sea igual o más compleja",
-              "¿Para qué gastar energía mental en resolver un problema insignificante en vez de reservarlo para los realmente importantes? Problemas de su propio trabajo, negocio y vida",
-            ],
           },
         ],
       },

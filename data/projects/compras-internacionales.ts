@@ -51,17 +51,17 @@ const comprasInternacionales: PortfolioProject = {
           },
           {
             heading: "01 - Mucho copiar y pegar",
-            paragraphList: ["Hayan muchos mecánicos para modificar los datos, las piezas del Lego, los ladrillos que, unidos, le han sentido a la casa como un todo nuevo y diferente: pasos que no son necesarios en sí aunque el resultado sí lo sea."],
+            paragraphList: ["Hayan muchos pasos mecánicos para modificar los datos, las piezas del Lego, los ladrillos que unidos le han sentido a la casa como un todo nuevo y diferente: pasos que no son necesarios en sí aunque el resultado sí lo sea."],
             images: ["/chinese-purchases-platform/Pasos para ver el estado actual de una compra de un cliente.png"],
           },
           {
             heading: "02 - Más errores",
-            paragraphList: ["Se disparan las posibilidades de errores al ingresar los datos: pegar datos del producto 2 en el producto 1 del Excel o el Notion, vincular el producto 5 con el cliente 3 cuando era para el 2"],
+            paragraphList: ["Se disparan las posibilidades de errores al ingresar los datos: pegar datos del producto 2 en el producto 1 del Excel o el Notion, vincular el producto 5 con el cliente 3 cuando era para el 2, etc..."],
             images: ["/chinese-purchases-platform/Errores manuales, desvinculados los productos de los clientes.png"],
           },
           {
             heading: "03 - Más horas de trabajo (innecesarias)",
-            paragraphList: ["Después de las 5 de la tarde. Frustración porque se siente que el despegue del negocio se atrasa cada vez más ya que esas valiosas de trabajo después de las 5 de la tarde de su trabajo principal a tiempo completo de lunes a viernes, muchas veces no se destina a avanzar con el negocio resolviendo problemas complejos o a vender, sino a tareas operativas mecánicas, como corregir información mal pegada."],
+            paragraphList: ["Frustración porque se siente que el despegue del negocio se atrasa cada vez más ya que esas valiosas horas de trabajo después de las 5 de la tarde de su trabajo principal a tiempo completo de lunes a viernes, muchas veces no se destina a avanzar con el negocio resolviendo problemas complejos o a vender, sino a tareas operativas mecánicas, como corregir información mal pegada."],
             images: ["/chinese-purchases-platform/Division de horas trabajadas.png"]
           }
         ],

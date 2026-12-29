@@ -13,16 +13,16 @@ const adiBaidambu: PortfolioProject = {
     {
       title: "Los problemas",
       subtitle: "Miembros de la junta",
-      
+
       blocks: [
         {
-          paragraphList: ["Los miembros de la junta les cuesta tener claridad en los números financieros porque están desordenados entre el mar de información en múltiples lugares:  facturas físicas, en correo, descargadas en la computadora, descargadas en el celular, las perdidas, las dañadas; archivo de Excel, notas de cuaderno, mensajes del chat del grupo de WhatsApp. Eso lo juega en contra porque:"],
-          items: [
+          paragraphList: [
+            "Los miembros de la junta les cuesta tener claridad en los números financieros porque están desordenados entre el mar de información en múltiples lugares:  facturas físicas, en correo, descargadas en la computadora, descargadas en el celular, las perdidas, las dañadas; archivo de Excel, notas de cuaderno, mensajes del chat del grupo de WhatsApp. Eso lo juega en contra porque:",
             "Primero, es más difícil tomar decisiones, darle luz verde o apagar proyectos prometedores porque falta o hay exceso de presupuesto financiero (hasta que chocan con pared).",
             "Segundo, cuesta obtener más financiación con entidades bancarias, ciudadanos y proyectos de ley porque no transmiten confianza ya que no proyectan las finanzas transparentes y accesibles para los demás.",
             "Tercero, no poder destinar suficiente tiempo en familia por tener que trabajar después de la jornada laboral en buscar facturas, escribirlos en un cuaderno y un Excel, verificar y analizar por qué no cuadran los números.",
           ],
-          images: ["/adi-baidambu/caos vs orden en finanzas.svg"]
+          images: ["/adi-baidambu/caos vs orden en finanzas.svg"],
         },
       ],
     },
@@ -31,13 +31,13 @@ const adiBaidambu: PortfolioProject = {
       subtitle: "Ciudadanos del barrio",
       blocks: [
         {
-          paragraphList: ["Es pan de cada día que el bus pase a una hora distinta a la que debería, entre 10 minutos antes o después. Lo que provoca el tener que alistarse en carreras o el perder el bus y tener que tomar otro 30 minutos, 1 hora o hasta 2 horas después "],
-          items: [
+          paragraphList: [
+            "Es pan de cada día que el bus pase a una hora distinta a la que debería, entre 10 minutos antes o después. Lo que provoca el tener que alistarse en carreras o el perder el bus y tener que tomar otro 30 minutos, 1 hora o hasta 2 horas después",
             "La empresa del bus no actualiza los horarios de los buses, sobre todo porque en estos casos, son detalles muy pequeños e imposibles de controlar como: si hay o no hay presa, si el chofer del bus duró un poco más yendo al baño o almorzando…",
             "Es frustrante el tener que alistarse en carreras, perder el bus y atrasarse 1-2 horas o más para ir a hacer mandados, una cita en el hospital (que son difíciles de obtener una), etc",
             "¿Por qué aguantar un pésimo servicio al cliente, incluso si el ciudadano paga sus impuestos? ",
           ],
-          images: ["/adi-baidambu/llegar-tarde-al-bus.png"]
+          images: ["/adi-baidambu/llegar-tarde-al-bus.png"],
         },
       ],
     },
@@ -46,7 +46,9 @@ const adiBaidambu: PortfolioProject = {
       subtitle: "ADI Baidambú",
       blocks: [
         {
-          paragraphList: ["Ni las apps de finanzas del mercado ni las enfocadas para asociaciones resuelven lo básico, pero se quedan cortas cuando se trata de englobar y vincular las áreas de: finanzas, proyectos y reportes por períodos. Ahí entra mi perfil ya que soy desarrollador de software con formación técnica en contabilidad"],
+          paragraphList: [
+            "Ni las apps de finanzas del mercado ni las enfocadas para asociaciones resuelven lo básico, pero se quedan cortas cuando se trata de englobar y vincular las áreas de: finanzas, proyectos y reportes por períodos. Ahí entra mi perfil ya que soy desarrollador de software con formación técnica en contabilidad",
+          ],
           images: [],
         },
       ],
@@ -92,25 +94,23 @@ const adiBaidambu: PortfolioProject = {
       blocks: [
         {
           heading: "Incluye",
-          paragraphList: [""],
-          images: [],
-          items: [
-            "Finanzas simples: Registro de ingresos y egresos, con filtros por fecha, tipo y monto.",
-            "Detalle de cada movimiento: Más allá del básico (titulo, monto y categoría). Esto para poder ver la evolución y tener más control de quién hizo qué",
-            "Ubicación del bus por GPS: tanto ubicación en tiempo real y un mapa para poder visualizar",
-            "Diseño adaptable: funciona en teléfono y en computadora.",
+          paragraphList: [
+            "- Finanzas simples: Registro de ingresos y egresos, con filtros por fecha, tipo y monto.",
+            "- Detalle de cada movimiento: Más allá del básico (titulo, monto y categoría). Esto para poder ver la evolución y tener más control de quién hizo qué",
+            "- Ubicación del bus por GPS: tanto ubicación en tiempo real y un mapa para poder visualizar",
+            "- Diseño adaptable: funciona en teléfono y en computadora.",
           ],
+          images: [],
         },
         {
           heading: "No incluye (por ahora)",
-          paragraphList: [""],
-          images: [],
-          items: [
-            "Extracción de montos automática: con base en la carga de facturas",
-            "Gestión de proyectos: con sus tareas relacionadas y porcentaje de progreso",
-            "Carga de comprobantes: como documentos",
-            "Gráficos y reportes: de la situación actual como de la evolución en el tiempo",
+          paragraphList: [
+            "- Extracción de montos automática: con base en la carga de facturas",
+            "- Gestión de proyectos: con sus tareas relacionadas y porcentaje de progreso",
+            "- Carga de comprobantes: como documentos",
+            "- Gráficos y reportes: de la situación actual como de la evolución en el tiempo",
           ],
+          images: [],
         },
       ],
     },
@@ -121,7 +121,9 @@ const adiBaidambu: PortfolioProject = {
       blocks: [
         {
           heading: "Paso 1",
-          paragraphList: ["Clickear el botón “Agregar” debajo de “Todos los movimientos”"],
+          paragraphList: [
+            "Clickear el botón “Agregar” debajo de “Todos los movimientos”",
+          ],
           images: ["/adi-baidambu/registrar-paso-1.png"],
         },
         {
@@ -136,12 +138,16 @@ const adiBaidambu: PortfolioProject = {
         },
         {
           heading: "Paso 4",
-          paragraphList: ["Ingresar los datos de trazabilidad (no son obligatorios llenarlos de una vez)"],
+          paragraphList: [
+            "Ingresar los datos de trazabilidad (no son obligatorios llenarlos de una vez)",
+          ],
           images: ["/adi-baidambu/registrar-paso-4.png"],
         },
         {
           heading: "Listo",
-          paragraphList: ["La nueva transacción aparece y los montos fueron actualizados"],
+          paragraphList: [
+            "La nueva transacción aparece y los montos fueron actualizados",
+          ],
           images: ["/adi-baidambu/registrar-listo.png"],
         },
       ],
@@ -173,7 +179,9 @@ const adiBaidambu: PortfolioProject = {
         },
         {
           heading: "Listo",
-          paragraphList: ["La tarjeta no aparece y los montos fueron actualizados"],
+          paragraphList: [
+            "La tarjeta no aparece y los montos fueron actualizados",
+          ],
           images: ["/adi-baidambu/eliminar-listo.png"],
         },
       ],
