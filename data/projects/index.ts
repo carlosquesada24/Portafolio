@@ -3,6 +3,8 @@ import musoc from "./musoc";
 import adiBaidambu from "./adi-baidambu";
 import comprasInternacionales from "./compras-internacionales";
 import cpnInventarios from "./cpn-inventarios";
+import clientsPortalJobHunting from "./clients-portal-job-hunting";
+import migrationToWebInsuranceAgency from "./migration-to-web-insurance-agency";
 
 
 export type {
@@ -16,7 +18,9 @@ const portfolioProjects: PortfolioProject[] = [
   musoc,
   adiBaidambu,
   comprasInternacionales,
-  cpnInventarios
+  cpnInventarios,
+  clientsPortalJobHunting,
+  migrationToWebInsuranceAgency
 ];
 
 export default portfolioProjects;
