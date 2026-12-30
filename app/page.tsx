@@ -71,7 +71,7 @@ export default function Home() {
           <div className="overflow-hidden rounded-2xl border border-[#302F2C]/10 bg-white p-2 shadow-sm dark:border-[#EFEDE3]/20">
             <img
               src="/qr-main.svg"
-              alt="Código QR para abrir el portafolio de Carlos Quesada en https://portafolio-pi-pied-12.vercel.app/"
+              alt="Código QR para abrir el portafolio de Carlos Quesada en https://https://www.carlosquesadasistemas.com/"
               width={176}
               height={176}
               loading="lazy"
